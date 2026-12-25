@@ -17,13 +17,13 @@ A repository called `.github` is special on GitHub. Its pages and forms show up 
 
 **The forms set no label.** GitHub leaves a label out, without a word, when the repository does not have it. The first line of a form says which kind it is.
 
-**The guide stands in `clusters`,** beside the one command that it explains, and is tried with it. It needs Linux with Docker and KVM, and room for two virtual machines: 20 GB of memory with 12 threads, and 2 GB with 2. Nothing is installed, and no port is opened to a network. The visitor signs in as one of the invented people. The first page has the link, what the machine needs, and the day on which the guide last worked. Looked at: the steps here as well. They would soon differ.
+**The guide stands in `clusters`,** beside the one command that it explains, and is tried with it. It needs Linux with Docker and KVM, and room for two virtual machines: 22 GB of memory with 12 threads, and 2 GB with 2. Nothing is installed, and no port is opened to a network. The visitor signs in as one of the invented people. The first page has the link, what the machine needs, and the day on which the guide last worked. Looked at: the steps here as well. They would soon differ.
 
 **A stranger's run waits for a yes,** also when that person has helped before. GitHub's usual setting asks only the first time, and one good change is easy to make. The setting is in `org/settings/actions.yaml`. What strangers could start by themselves, such as a run after a comment, starts nowhere (`org/github-settings`).
 
 **No e-mail address stands anywhere.** `org/settings/security.yaml` switches on GitHub's private reports for every public repository, and they need none. Whoever wants to tell us in private how somebody behaved uses the same form. Looked at: an address for Security. It would be one more private thing in public.
 
-**We promise that nothing private is public, and `workflows` checks it.** `repository.yml` runs on every pull request, inside the shared builds or alone (`workflows/app-build`), and nothing goes in while it is red (`guardrails/approval`). In a team's wiki, where nobody has to ask, it can only tell afterwards. It looks for addresses from private networks, for personal e-mail addresses and for keys. The addresses of the demo's own networks and the invented people pass. The names of our machines stand on a list outside Git, read before each push. Looked at: one run at night over everything. By then somebody has read it. Porthos reads the whole history as well (`porthos/look`).
+**We promise that nothing private is public, and `workflows` checks it.** `repository.yml` runs on every pull request, inside the shared builds or alone (`workflows/app-build`), and nothing goes in while it is red (`guardrails/approval`). In a team's wiki, where nobody has to ask, it can only tell afterwards. It looks for addresses from private networks, for personal e-mail addresses, also behind each commit, and for keys. The addresses of the demo's own networks and the invented people pass. The names of our machines stand on a list outside Git, read before each push. Looked at: one run at night over everything. By then somebody has read it. Porthos reads the whole history as well (`porthos/look`).
 
 **We promise little and keep it.** Two weeks for a question, 5 working days for a flaw. One person can keep that next to a job. No robot answers in our name.
 
@@ -33,7 +33,7 @@ A repository called `.github` is special on GitHub. Its pages and forms show up 
 
 - [Somebody takes the firm for a real one] → the first lines say it, no page asks for data, and there is no phone number or address.
 - [What stood in a branch was public, even if the check then refuses it] → the page of the check says what to do: a key is changed at once.
-- [A merge can publish somebody's e-mail address, and no check of files sees it] → everybody hides it in GitHub's settings first.
+- [A merge can publish somebody's e-mail address after the check] → everybody hides it in GitHub's settings first.
 - [GitHub writes about a private report only to people who watch that repository] → whoever answers for Security watches all of them.
 - [Security can't see a private report without the right] → an owner gives the team that right. Until then the owner reads them.
 - [The demo needs GitHub Apps whose keys only we have] → the guide starts what is public and follows our Git. Whoever wants to make their own apps needs their own organisation, and the guide says so.
