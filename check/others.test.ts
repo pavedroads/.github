@@ -25,6 +25,9 @@ before(async () => {
     const { team, visibility, retired } = typeof line === 'string' ? { team: line } as Exclude<Line, string> : line
     return { name, team, open: visibility !== 'private' && !retired }
   })
+  // Its line in `org` comes first, and the repository a little later.
+  const notYet = await where('tree/main', 404)
+  all = all.filter(({ name }) => !notYet.includes(name))
   assert.ok(all.length > 15)
 })
 
