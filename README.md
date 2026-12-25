@@ -1,8 +1,6 @@
 # .github
 
-The front door: what this is, how to try it, how to ask, how to tell us about a flaw.
-
-**Start with the spec.** [Why and what](openspec/changes/open-the-front-door/proposal.md), [how](openspec/changes/open-the-front-door/design.md), [what is done and what is not](openspec/changes/open-the-front-door/tasks.md). It was written first, and it is what we build against.
+The front door: what this is, how to try it, how to ask, how to tell us about a flaw. What it promises, and how far it is: [the spec](openspec/changes/open-the-front-door/proposal.md), [how it is built](openspec/changes/open-the-front-door/design.md), and [what is done and what is not](openspec/changes/open-the-front-door/tasks.md).
 
 What a visitor sees first. GitHub shows [profile/README.md](profile/README.md) on the page of the organisation. It shows the other pages and the forms in each of our repositories that has none of its own.
 
@@ -16,6 +14,8 @@ What a visitor sees first. GitHub shows [profile/README.md](profile/README.md) o
 | [.github/ISSUE_TEMPLATE](.github/ISSUE_TEMPLATE) | the three forms: a question, something is wrong, a wish |
 
 No other repository may have a form of its own. As soon as it has one, GitHub shows none of ours there.
+
+**Not seen yet:** somebody from outside the organisation who sends a form or a pull request. Both wait for the first visitor.
 
 ## Try it in five minutes
 
