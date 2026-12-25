@@ -25,7 +25,7 @@ A repository called `.github` is special on GitHub. Its pages and forms show up 
 
 **We promise that nothing private is public, and `workflows` checks it.** `repository.yml` runs on every pull request, inside the shared builds or alone (`workflows/app-build`), and nothing goes in while it is red (`guardrails/approval`). In a team's wiki, where nobody has to ask, it can only tell afterwards. It looks for addresses from private networks, for personal e-mail addresses, also behind each commit, and for keys. The addresses of the demo's own networks and the invented people pass. The names of our machines stand on a list outside Git, read before each push. Looked at: one run at night over everything. By then somebody has read it. Porthos reads the whole history as well (`porthos/look`).
 
-**We promise little and keep it.** Two weeks for a question, 5 working days for a flaw. One person can keep that next to a job. No robot answers in our name.
+**We promise little and keep it.** Two weeks for a question, 5 working days for a flaw. One person can keep that next to a job.
 
 **The licence is a file in each repository.** GitHub does not hand it down. The starter code brings it for apps, we add it by hand to our own, and the check that goes through all repositories every hour anyway names what is missing. Looked at: a timed run of its own for this.
 
