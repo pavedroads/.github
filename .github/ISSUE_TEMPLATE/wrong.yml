@@ -1,0 +1,30 @@
+name: Something is wrong
+description: A step did not work, a page is wrong, or a program did not do what it says.
+title: 'Wrong: '
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Something is wrong.** A person answers within two weeks. The page is wrong, or the program. Never you.
+
+        Could somebody misuse it? Then [tell us in private](https://github.com/pavedroads/.github/blob/main/SECURITY.md) in place of this form.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What did not work?
+      description: One sentence is enough. If you have the answer of the program, copy it here.
+    validations: {required: true}
+  - type: input
+    id: where
+    attributes:
+      label: Where was it?
+      description: The page and the step, or the command. A link from the handbook fills this in for you.
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes:
+      label: Which version?
+      description: At the end of each page of the handbook, or `pave doctor`. Leave it empty if you do not know.
+  - type: markdown
+    attributes:
+      value: 'Everybody can read this. Please write no private address, no key and no name of a customer.'

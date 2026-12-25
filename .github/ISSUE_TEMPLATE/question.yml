@@ -1,0 +1,23 @@
+name: A question
+description: You want to know something, and did not find it.
+title: 'Question: '
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This is a question.** A person answers within two weeks. The [handbook](https://pavedroads.github.io/handbook/) may be faster: it has one search over everything.
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you want to know?
+      description: One or two sentences are enough. There are no silly questions.
+    validations: {required: true}
+  - type: textarea
+    id: looked
+    attributes:
+      label: Where did you look?
+      description: The answer belongs there afterwards, so that the next person finds it.
+    validations: {required: true}
+  - type: markdown
+    attributes:
+      value: 'Everybody can read this. Please write no private address, no key and no name of a customer.'

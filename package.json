@@ -1,0 +1,18 @@
+{
+  "name": "@pavedroads/front-door",
+  "version": "0.0.0",
+  "description": "The check of the organisation's first page, its rules for visitors and its forms",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=26" },
+  "scripts": {
+    "test": "node --test 'check/*.test.ts'",
+    "types": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2",
+    "yaml": "2.9.1"
+  }
+}

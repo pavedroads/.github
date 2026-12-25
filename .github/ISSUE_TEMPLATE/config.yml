@@ -1,0 +1,9 @@
+# Only our forms, no empty page. A flaw has its own way, in private.
+blank_issues_enabled: false
+contact_links:
+  - name: A flaw that somebody could misuse
+    url: https://github.com/pavedroads/.github/blob/main/SECURITY.md
+    about: Please tell us in private, never in an issue.
+  - name: The handbook
+    url: https://pavedroads.github.io/handbook/
+    about: Most answers stand there, with one search over everything.
