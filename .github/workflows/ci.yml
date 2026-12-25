@@ -1,0 +1,26 @@
+# On each pull request: links, names, numbers and forms. Once a week again, because a page elsewhere can go away.
+name: ci
+on:
+  pull_request:
+  push: {branches: [main]}
+  schedule: [{cron: '23 5 * * 1'}]
+
+permissions: {}
+
+jobs:
+  pages:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    cache-mode: none
+    concurrency:
+      group: pages-${{ github.event.pull_request.number || github.sha }}
+      cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+    permissions: {contents: read}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {persist-credentials: false}
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: {node-version: 26.15.1, package-manager-cache: false}
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm run types
+      - run: npm test

@@ -1,0 +1,31 @@
+name: A wish
+description: Something that is not there yet, such as a golden path, an image or a language.
+title: 'Wish: '
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This is a wish.** A person answers within two weeks, with a yes, a no or a question. The next thing we build is the one that saves the most hours for everybody.
+  - type: textarea
+    id: want
+    attributes:
+      label: What would you like to be able to do?
+      description: Say what you want to reach, not how we should build it.
+    validations: {required: true}
+  - type: input
+    id: who
+    attributes:
+      label: Who would use it?
+      placeholder: Every team that sends files to another company
+    validations: {required: true}
+  - type: input
+    id: often
+    attributes:
+      label: How often?
+      placeholder: Twice a month in our team
+    validations: {required: true}
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today?
+      description: And how long does that take?

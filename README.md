@@ -2,8 +2,36 @@
 
 The front door: what this is, how to try it, how to ask, how to tell us about a flaw.
 
-What a visitor sees first.
+What a visitor sees first. GitHub shows [profile/README.md](profile/README.md) on the page of the organisation. It shows the other pages and the forms in each of our repositories that has none of its own.
 
-**Start with the spec.** [Why and what](openspec/changes/open-the-front-door/proposal.md), [how](openspec/changes/open-the-front-door/design.md), [what is done and what is not](openspec/changes/open-the-front-door/tasks.md). It was written first, and it is what we build against.
+| File | What it is |
+|---|---|
+| [profile/README.md](profile/README.md) | the first page of the organisation |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | how to propose a change |
+| [SECURITY.md](SECURITY.md) | how to tell us about a flaw, in private |
+| [SUPPORT.md](SUPPORT.md) | where to ask |
+| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | how we treat each other |
+| [.github/ISSUE_TEMPLATE](.github/ISSUE_TEMPLATE) | the three forms: a question, something is wrong, a wish |
+
+No other repository may have a form of its own. As soon as it has one, GitHub shows none of ours there.
+
+## Try it in five minutes
+
+You need Node 26.
+
+```console
+$ npm ci --ignore-scripts
+$ npm test
+```
+
+The check refuses a link that leads nowhere, a name with an @ before it, and a time or a share that is neither called a goal nor measured.
+
+## How it is released
+
+There are no versions. What is on `main` is what a visitor sees.
+
+## Where the rest is written
+
+**The spec:** [why and what](openspec/changes/open-the-front-door/proposal.md), [how](openspec/changes/open-the-front-door/design.md), [what is done and what is not](openspec/changes/open-the-front-door/tasks.md). It was written first, and it is what we build against. Everything longer stands in the [handbook](https://github.com/pavedroads/handbook).
 
 This repository belongs to Platform. It is one of several that make up [Paved Roads](https://github.com/pavedroads), a small and complete example of a developer platform. Licence: [MIT](LICENSE).
