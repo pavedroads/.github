@@ -2,6 +2,8 @@
 
 The front door: what this is, how to try it, how to ask, how to tell us about a flaw.
 
+**Start with the spec.** [Why and what](openspec/changes/open-the-front-door/proposal.md), [how](openspec/changes/open-the-front-door/design.md), [what is done and what is not](openspec/changes/open-the-front-door/tasks.md). It was written first, and it is what we build against.
+
 What a visitor sees first. GitHub shows [profile/README.md](profile/README.md) on the page of the organisation. It shows the other pages and the forms in each of our repositories that has none of its own.
 
 | File | What it is |
@@ -32,6 +34,6 @@ There are no versions. What is on `main` is what a visitor sees.
 
 ## Where the rest is written
 
-**The spec:** [why and what](openspec/changes/open-the-front-door/proposal.md), [how](openspec/changes/open-the-front-door/design.md), [what is done and what is not](openspec/changes/open-the-front-door/tasks.md). It was written first, and it is what we build against. Everything longer stands in the [handbook](https://github.com/pavedroads/handbook).
+Everything longer stands in the [handbook](https://github.com/pavedroads/handbook).
 
 This repository belongs to Platform. It is one of several that make up [Paved Roads](https://github.com/pavedroads), a small and complete example of a developer platform. Licence: [MIT](LICENSE).

@@ -24,7 +24,7 @@ A team describes its app in one short file and asks with one command, `pave`. Th
 
 One real person owns all of this today. So where a rule asks for two people, the change says "no second person". We would rather show that than hide it.
 
-**It is young.** Much of it was written on one December day in 2026, and not everything runs yet. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) is the honest list. A number that we have not measured is called a goal.
+**It is young.** Not everything runs yet, and no team from outside has worked with it. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) is the honest list. A number that we have not measured is called a goal.
 
 ## Try it
 
@@ -50,7 +50,7 @@ $ node command/main.ts app retire fees
 
 You sign in as Leila, who does not exist. Then you see what a new app would get, who agreed to a database and what it costs, and a no that says what to do.
 
-**All of it, on a machine of yours.** The guide stands in [clusters](https://github.com/pavedroads/clusters). It needs Linux with Docker and KVM, and room for two virtual machines: 26 GB of free memory, 14 threads and 60 GB of free disk. It installs nothing and opens no port. Nobody but us has followed it yet, so it may fail for you. Please tell us when it does.
+**All of it, on a machine of yours.** The guide stands in [clusters](https://github.com/pavedroads/clusters). It needs Linux with Docker and KVM, and room for two virtual machines: 26 GB of free memory, 14 threads and 60 GB of free disk. It installs nothing, and opens no port to your network. Nobody but us has followed it yet, so it may fail for you. Please tell us when it does.
 
 ## Where is what
 
