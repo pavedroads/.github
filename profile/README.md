@@ -28,8 +28,29 @@ One real person owns all of this today. So where a rule asks for two people, the
 
 ## Try it
 
-- **Now, in your browser.** Follow [a payment of £20](https://pavedroads.github.io/handbook/understand/the-company/) through the firm, then see [how it is built](https://pavedroads.github.io/handbook/understand/how-it-is-built/). There are drawings.
-- **On your own computer.** The guide stands in [clusters](https://github.com/pavedroads/clusters). It needs Linux with Docker and KVM, and room for two virtual machines: 22 GB of memory and 14 threads. It installs nothing and opens no port. Nobody but us has followed it yet, so it may fail for you. Please tell us when it does.
+**Now, in your browser.** Follow [a payment of £20](https://pavedroads.github.io/handbook/understand/the-company/) through the firm, then see [how it is built](https://pavedroads.github.io/handbook/understand/how-it-is-built/). There are drawings.
+
+**In a few minutes, on your computer.** You need Git and Node 26. A small program plays the platform, so nothing real is made or changed:
+
+```console
+$ git clone https://github.com/pavedroads/pave && cd pave
+$ npm ci --ignore-scripts
+$ node command/test/stand-in.ts 7090
+```
+
+In a second terminal, in the same folder:
+
+```console
+$ export PAVE_ADDRESS=pavedroads.localhost:7090
+$ node command/main.ts login --code
+$ node command/main.ts app create vouchers --type api --purpose "Sells vouchers" --tier low --data internal --plan
+$ node command/main.ts why refunds/db
+$ node command/main.ts app retire fees
+```
+
+You sign in as Leila, who does not exist. Then you see what a new app would get, who agreed to a database and what it costs, and a no that says what to do.
+
+**All of it, on a machine of yours.** The guide stands in [clusters](https://github.com/pavedroads/clusters). It needs Linux with Docker and KVM, and room for two virtual machines: 22 GB of memory and 14 threads. It installs nothing and opens no port. Nobody but us has followed it yet, so it may fail for you. Please tell us when it does.
 
 ## Where is what
 

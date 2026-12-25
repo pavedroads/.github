@@ -1,4 +1,4 @@
-# On each pull request: links, names, numbers and forms. Once a week again, because a page elsewhere can go away.
+# On each pull request: links, names, numbers, forms, and the commands of the first page. Once a week again, because a page elsewhere can go away.
 name: ci
 on:
   pull_request:
