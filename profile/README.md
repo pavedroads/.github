@@ -69,12 +69,16 @@ The first time it fetches about 2 GB of images. Then it prints the address of `m
 
 ## Where is what
 
+The first word of a name says whose it is. `platform-` belongs to the team Platform and `security-` to the team Security. Behind `product-` stands an app, and behind `team-` the wiki of a team. [Every repository, and what is in it](https://pavedroads.github.io/handbook/look-up/repositories/)
+
 | If you want to see | Look at |
 |---|---|
 | how a team asks, and what a no looks like | [platform-pave](https://github.com/pavedroads/platform-pave) |
 | the ready-made ways, and the code an app begins with | [platform-golden-paths](https://github.com/pavedroads/platform-golden-paths) |
 | the rules that nobody can bypass, and the page where a person approves a release | [security-guardrails](https://github.com/pavedroads/security-guardrails) |
 | how an image is built and signed | [platform-workflows](https://github.com/pavedroads/platform-workflows) |
+| how our scanner looks for flaws in every image, before it goes live and every day after | [security-scanning](https://github.com/pavedroads/security-scanning) |
+| the code of an app, such as the one that takes a customer's payment | [product-api-payments](https://github.com/pavedroads/product-api-payments) |
 | who may do what, as files | [org](https://github.com/pavedroads/org) |
 | what the parts promise each other | [specs](https://github.com/pavedroads/specs) |
 
