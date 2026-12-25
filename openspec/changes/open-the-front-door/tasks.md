@@ -1,5 +1,7 @@
 # Tasks
 
+A task gets its tick when its whole test has passed. Each open one says what is missing, and often what was seen already.
+
 ## 1. What nobody has tried yet
 
 - [ ] 1.1 Open a pull request and an issue with an account that is not in the organisation. The owner has to lend one. See that our pages and forms show up in a repository that has none, and that no workflow runs before somebody has said yes, also on the second pull request. Open: it waits for an account that is not in the organisation.
