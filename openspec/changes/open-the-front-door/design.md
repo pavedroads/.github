@@ -7,23 +7,23 @@ A repository called `.github` is special on GitHub. Its pages and forms show up 
 ## Goals / Non-Goals
 
 - Goals: a stranger knows in one minute what this is, and nothing they send can do harm or get lost.
-- Non-goals: teaching the platform (`handbook/pages`), building the demo (`clusters/demo-machine`), and who reads a change (`guardrails/approval`).
+- Non-goals: teaching the platform (`handbook/pages`), building the demo (`platform-clusters/demo-machine`), and who reads a change (`security-guardrails/approval`).
 
 ## Decisions
 
 **Only what GitHub has.** `profile/README.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md`, three forms, and one form for flaws. A visitor arrives on GitHub first, and these pages need nothing that runs. For everything longer they lead to `pavedroads.dev`. Looked at: that site as the first page. It would be one click further away.
 
-**No repository has a form of its own.** As soon as one repository has one, GitHub shows none of ours there. So the wish for a path or an image is one of the three, and neither `golden-paths` nor `images` needs another. Looked at: a set for each repository. That is 23 sets that drift apart.
+**No repository has a form of its own.** As soon as one repository has one, GitHub shows none of ours there. So the wish for a path or an image is one of the three, and neither `platform-golden-paths` nor `platform-images` needs another. Looked at: a set for each repository. That is 23 sets that drift apart.
 
 **The forms set no label.** GitHub leaves a label out, without a word, when the repository does not have it. The first line of a form says which kind it is.
 
-**The guide stands in `clusters`,** beside the one command that it explains, and is tried with it. It needs Linux with Docker and KVM, and room for two virtual machines: 22 GB of memory with 12 threads, and 2 GB with 2. Nothing is installed, and no port is opened to a network. The visitor signs in as one of the invented people. The first page has the link, what the machine needs, and the day on which the guide last worked. Looked at: the steps here as well. They would soon differ.
+**The guide stands in `platform-clusters`,** beside the one command that it explains, and is tried with it. It needs Linux with Docker and KVM, and room for two virtual machines: 22 GB of memory with 12 threads, and 2 GB with 2. Nothing is installed, and no port is opened to a network. The visitor signs in as one of the invented people. The first page has the link, what the machine needs, and the day on which the guide last worked. Looked at: the steps here as well. They would soon differ.
 
 **A stranger's run waits for a yes,** also when that person has helped before. GitHub's usual setting asks only the first time, and one good change is easy to make. The setting is in `org/settings/actions.yaml`. What strangers could start by themselves, such as a run after a comment, starts nowhere (`org/github-settings`).
 
 **No e-mail address stands anywhere.** `org/settings/security.yaml` switches on GitHub's private reports for every public repository, and they need none. Whoever wants to tell us in private how somebody behaved uses the same form. Looked at: an address for Security. It would be one more private thing in public.
 
-**We promise that nothing private is public, and `workflows` checks it.** `repository.yml` runs on every pull request, inside the shared builds or alone (`workflows/app-build`), and nothing goes in while it is red (`guardrails/approval`). In a team's wiki, where nobody has to ask, it can only tell afterwards. It looks for addresses from private networks, for personal e-mail addresses, also behind each commit, and for keys. The addresses of the demo's own networks and the invented people pass. The names of our machines stand on a list outside Git, read before each push. Looked at: one run at night over everything. By then somebody has read it. Porthos reads the whole history as well (`porthos/look`).
+**We promise that nothing private is public, and `platform-workflows` checks it.** `repository.yml` runs on every pull request, inside the shared builds or alone (`platform-workflows/app-build`), and nothing goes in while it is red (`security-guardrails/approval`). In a team's wiki, where nobody has to ask, it can only tell afterwards. It looks for addresses from private networks, for personal e-mail addresses, also behind each commit, and for keys. The addresses of the demo's own networks and the invented people pass. The names of our machines stand on a list outside Git, read before each push. Looked at: one run at night over everything. By then somebody has read it. Porthos, our scanner, reads the whole history as well (`security-scanning/look`).
 
 **We promise little and keep it.** Two weeks for a question, 5 working days for a flaw. One person can keep that next to a job.
 
