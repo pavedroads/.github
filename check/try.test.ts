@@ -21,15 +21,15 @@ test('Try it: the commands of the first page work in an empty folder', { timeout
   const got = spawnSync('bash', ['-ec', steps.join('\n')], { cwd: folder, env, encoding: 'utf8' })
   assert.equal(got.status, 0, got.stderr)
 
-  const standIn = spawn('bash', ['-c', `exec ${here(last)}`], { cwd: join(folder, 'pave'), env })
+  const standIn = spawn('bash', ['-c', `exec ${here(last)}`], { cwd: join(folder, 'platform-pave'), env })
   t.after(() => { standIn.kill() })
   await once(standIn.stdout, 'data')
 
   const [address, ...commands] = then!.map(here)
-  const answers = commands.map(command => spawnSync('bash', ['-c', `${address}\n${command}`], { cwd: join(folder, 'pave'), env, encoding: 'utf8' }))
+  const answers = commands.map(command => spawnSync('bash', ['-c', `${address}\n${command}`], { cwd: join(folder, 'platform-pave'), env, encoding: 'utf8' }))
   const said = answers.map(({ stdout, stderr }) => `${stdout}${stderr}`)
   assert.match(said[0]!, /Signed in as Leila/)
-  assert.match(said[1]!, /repository pavedroads\/app-api-vouchers\n[\s\S]*Nothing was made/)
+  assert.match(said[1]!, /repository pavedroads\/product-api-vouchers\n[\s\S]*Nothing was made/)
   assert.match(said[2]!, /Agreed[\s\S]*Cost/)
   assert.match(said[3]!, /payouts still calls it[\s\S]*Remove that line/)
   assert.deepEqual(answers.map(({ status }) => status), [0, 0, 0, 6])

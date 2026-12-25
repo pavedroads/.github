@@ -2,8 +2,8 @@
 
 Thank you. Please tell us in private, so that nobody can misuse it before it is mended.
 
-1. Open the repository where the flaw is. If you do not know which one, take [guardrails](https://github.com/pavedroads/guardrails).
-2. Open "Security", then "Report a vulnerability". Or follow the direct link: [report a flaw](https://github.com/pavedroads/guardrails/security/advisories/new).
+1. Open the repository where the flaw is. If you do not know which one, take [security-guardrails](https://github.com/pavedroads/security-guardrails).
+2. Open "Security", then "Report a vulnerability". Or follow the direct link: [report a flaw](https://github.com/pavedroads/security-guardrails/security/advisories/new).
 3. Say what somebody could do with it, and how you found it. A few sentences are enough. You do not need a finished attack.
 
 You need an account on GitHub. Only the people who answer for security here can read your report. There is no e-mail address for this.

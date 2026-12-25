@@ -16,7 +16,7 @@ The organisation's page SHALL say first that the firm and its people are invente
 
 ### Requirement: It can be tried on one machine
 
-The platform has no public address. One guide SHALL bring a stranger from a Linux machine to our running apps (`clusters/demo-machine`), without a right from us. It SHALL say first what the machine needs, how long it takes, and when it last worked.
+The platform has no public address. One guide SHALL bring a stranger from a Linux machine to our running apps (`platform-clusters/demo-machine`), without a right from us. It SHALL say first what the machine needs, how long it takes, and when it last worked.
 
 #### Scenario: On a spare computer
 - **WHEN** a visitor follows the guide
@@ -35,12 +35,12 @@ Every repository SHALL offer the same three forms: a question, something is wron
 `SECURITY.md` SHALL lead to GitHub's private report, which only Security and the owners can read, and to no e-mail address. A person SHALL answer within 5 working days. Whoever found the flaw is named, if they like.
 
 #### Scenario: One refund, paid twice
-- **WHEN** a visitor knows how to get one refund twice, and reports it in refunds
+- **WHEN** a visitor knows how to get one refund twice, and reports it in `product-api-refunds`
 - **THEN** Amara can read it, and no other visitor can
 
 ### Requirement: A stranger's change waits for us
 
-Anybody may read, copy and propose, nothing else. `CONTRIBUTING.md` SHALL say which repositories take a change, and that two of us read it (`guardrails/approval`). No workflow SHALL run on it until one of us has looked and said so, every time. Then it gets the checks, and no secret, no right to write or sign, no test copy, no agent, and no run of ours reads what it left.
+Anybody may read, copy and propose, nothing else. `CONTRIBUTING.md` SHALL say which repositories take a change, and that two of us read it (`security-guardrails/approval`). No workflow SHALL run on it until one of us has looked and said so, every time. Then it gets the checks, and no secret, no right to write or sign, no test copy, no agent, and no run of ours reads what it left.
 
 #### Scenario: A change that looks for secrets
 - **WHEN** a stranger's pull request changes a workflow to send away what it finds
@@ -51,7 +51,7 @@ Anybody may read, copy and propose, nothing else. `CONTRIBUTING.md` SHALL say wh
 A check in every repository SHALL refuse a change with an address from a private network other than the demo's own, a personal e-mail address (also behind a commit) or a key, and name the line or commit without repeating it. Names of our machines and networks SHALL never stand in Git: a list outside it is read before each push.
 
 #### Scenario: An address slips in
-- **WHEN** Mateo's pull request in `clusters` holds the address of our machine
+- **WHEN** Mateo's pull request in `platform-clusters` holds the address of our machine
 - **THEN** the check refuses it, and says that it was public already
 
 ### Requirement: The licence stands in every repository

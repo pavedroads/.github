@@ -37,7 +37,7 @@ One real person owns all of this today. Nearly all of it was put in place in one
 **In a few minutes, on your computer.** You need Git and Node 26. A small program plays the platform, so nothing real is made or changed:
 
 ```console
-$ git clone https://github.com/pavedroads/pave && cd pave
+$ git clone https://github.com/pavedroads/platform-pave && cd platform-pave
 $ npm ci --ignore-scripts
 $ node command/test/stand-in.ts 7090
 ```
@@ -59,22 +59,22 @@ You sign in as Leila, who does not exist. The small program signs you in by itse
 **The five apps, with a shop that you can click through.** You need Node 26, Docker with Compose, and 700 MB of free memory. Nobody has tried it on anything but Linux:
 
 ```console
-$ git clone https://github.com/pavedroads/golden-paths && cd golden-paths/practice/together
+$ git clone https://github.com/pavedroads/platform-golden-paths && cd platform-golden-paths/practice/together
 $ npm run up
 ```
 
-The first time it fetches about 2 GB of images. Then it prints the address of `merchant-app`: sign up an invented café, open its till, and pay with a pretend card. [Its page](https://github.com/pavedroads/golden-paths/tree/main/practice/together) says how to let customers come, how to pay the cafés out, and how to see that the books match. `npm run down` takes it all away.
+The first time it fetches about 2 GB of images. Then it prints the address of `merchant-app`: sign up an invented café, open its till, and pay with a pretend card. [Its page](https://github.com/pavedroads/platform-golden-paths/tree/main/practice/together) says how to let customers come, how to pay the cafés out, and how to see that the books match. `npm run down` takes it all away.
 
-**All of it, on a machine of yours.** The guide stands in [clusters](https://github.com/pavedroads/clusters). It needs Linux with Docker and KVM, and room for two virtual machines: 26 GB of free memory, 14 threads and 60 GB of free disk. It installs nothing, and opens no port to your network. Nobody but us has followed it yet, so it may fail for you. Please tell us when it does.
+**All of it, on a machine of yours.** The guide stands in [platform-clusters](https://github.com/pavedroads/platform-clusters). It needs Linux with Docker and KVM, and room for two virtual machines: 26 GB of free memory, 14 threads and 60 GB of free disk. It installs nothing, and opens no port to your network. Nobody but us has followed it yet, so it may fail for you. Please tell us when it does.
 
 ## Where is what
 
 | If you want to see | Look at |
 |---|---|
-| how a team asks, and what a no looks like | [pave](https://github.com/pavedroads/pave) |
-| the ready-made ways, and the code an app begins with | [golden-paths](https://github.com/pavedroads/golden-paths) |
-| the rules that nobody can bypass, and the page where a person approves a release | [guardrails](https://github.com/pavedroads/guardrails) |
-| how an image is built and signed | [workflows](https://github.com/pavedroads/workflows) |
+| how a team asks, and what a no looks like | [platform-pave](https://github.com/pavedroads/platform-pave) |
+| the ready-made ways, and the code an app begins with | [platform-golden-paths](https://github.com/pavedroads/platform-golden-paths) |
+| the rules that nobody can bypass, and the page where a person approves a release | [security-guardrails](https://github.com/pavedroads/security-guardrails) |
+| how an image is built and signed | [platform-workflows](https://github.com/pavedroads/platform-workflows) |
 | who may do what, as files | [org](https://github.com/pavedroads/org) |
 | what the parts promise each other | [specs](https://github.com/pavedroads/specs) |
 

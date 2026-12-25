@@ -7,9 +7,9 @@ Anybody may read, copy and propose. Small changes are the best way in: a sentenc
 | Repository | A change from outside |
 |---|---|
 | `handbook`, `.github` | yes, please. Also one single word |
-| `pave`, `golden-paths`, `workflows`, `clusters`, `guardrails`, `porthos`, `agents`, `specs`, `images` | yes. For more than a small mending, [open a wish](https://github.com/pavedroads/handbook/issues/new?template=wish.yml) first, so that nobody works for nothing |
+| `platform-agents`, `platform-clusters`, `platform-golden-paths`, `platform-images`, `platform-pave`, `platform-workflows`, `security-guardrails`, `security-scanning`, `specs` | yes. For more than a small mending, [open a wish](https://github.com/pavedroads/handbook/issues/new?template=wish.yml) first, so that nobody works for nothing |
 | `org` | no. It says who the people of the firm are |
-| `deployments` | no. Only our program writes there |
+| `platform-deployments` | no. Only our program writes there |
 | the apps and the wikis of the teams | no. They belong to the story of the invented teams |
 
 ## How it goes
