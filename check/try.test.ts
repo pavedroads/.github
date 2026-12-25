@@ -29,8 +29,7 @@ test('Try it: the commands of the first page work in an empty folder', { timeout
   const answers = commands.map(command => spawnSync('bash', ['-c', `${address}\n${command}`], { cwd: join(folder, 'pave'), env, encoding: 'utf8' }))
   const said = answers.map(({ stdout, stderr }) => `${stdout}${stderr}`)
   assert.match(said[0]!, /Signed in as Leila/)
-  // A repository is called after its app. Soon it says what kind of app it is too: app-api-vouchers.
-  assert.match(said[1]!, /repository pavedroads\/(app-api-)?vouchers\n[\s\S]*Nothing was made/)
+  assert.match(said[1]!, /repository pavedroads\/app-api-vouchers\n[\s\S]*Nothing was made/)
   assert.match(said[2]!, /Agreed[\s\S]*Cost/)
   assert.match(said[3]!, /payouts still calls it[\s\S]*Remove that line/)
   assert.deepEqual(answers.map(({ status }) => status), [0, 0, 0, 6])
