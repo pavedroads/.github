@@ -22,7 +22,7 @@ A team describes its app in one short file and asks with one command, `pave`. Th
 | the bank and the card processor: two small programs of ours | the clusters, on one computer |
 | every payment | the signatures, and the locks that check them |
 
-One real person owns all of this today. So where a rule asks for two people, the change says "no second person". We would rather show that than hide it.
+One real person owns all of this today. Nearly all of it was put in place in one night, from 24 to 25 December 2026, through one account, so no second real person has read it yet. Where a rule asks for two people, the change says "no second person". We would rather show that than hide it.
 
 **It is young.** Not everything runs yet, and no team from outside has worked with it. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) is the honest list. A number that we have not measured is called a goal.
 
@@ -48,7 +48,18 @@ $ node command/main.ts why refunds/db
 $ node command/main.ts app retire fees
 ```
 
-You sign in as Leila, who does not exist. Then you see what a new app would get, who agreed to a database and what it costs, and a no that says what to do.
+You sign in as Leila, who does not exist. The small program signs you in by itself, so you need not open the address that the command shows. Then you see what a new app would get, who agreed to a database and what it costs, and a no that says what to do.
+
+`npm ci` says a few times that it skips an integrity check. It means our own packages. npm takes them from GitHub by the number of a commit, and such a number belongs to exactly one content.
+
+**The five apps, with a shop that you can click through.** You need Node 26, Docker with Compose, and 700 MB of free memory. Nobody has tried it on anything but Linux:
+
+```console
+$ git clone https://github.com/pavedroads/golden-paths && cd golden-paths/practice/together
+$ npm run up
+```
+
+The first time it fetches about 2 GB of images. Then it prints the address of `merchant-app`: sign up an invented café, open its till, and pay with a pretend card. [Its page](https://github.com/pavedroads/golden-paths/tree/main/practice/together) says how to let customers come, how to pay the cafés out, and how to see that the books match. `npm run down` takes it all away.
 
 **All of it, on a machine of yours.** The guide stands in [clusters](https://github.com/pavedroads/clusters). It needs Linux with Docker and KVM, and room for two virtual machines: 26 GB of free memory, 14 threads and 60 GB of free disk. It installs nothing, and opens no port to your network. Nobody but us has followed it yet, so it may fail for you. Please tell us when it does.
 
@@ -58,7 +69,7 @@ You sign in as Leila, who does not exist. Then you see what a new app would get,
 |---|---|
 | how a team asks, and what a no looks like | [pave](https://github.com/pavedroads/pave) |
 | the ready-made ways, and the code an app begins with | [golden-paths](https://github.com/pavedroads/golden-paths) |
-| what nobody goes around, and the page for a yes | [guardrails](https://github.com/pavedroads/guardrails) |
+| the rules that nobody can bypass, and the page where a person approves a release | [guardrails](https://github.com/pavedroads/guardrails) |
 | how an image is built and signed | [workflows](https://github.com/pavedroads/workflows) |
 | who may do what, as files | [org](https://github.com/pavedroads/org) |
 | what the parts promise each other | [specs](https://github.com/pavedroads/specs) |

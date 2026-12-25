@@ -10,6 +10,6 @@
 
 Every repository has the same three forms. If you know which one it is about, open the form there. If not, take the handbook, and we move it.
 
-**A person answers within two weeks.** No robot answers in our name. One real person does this beside a job, so please be patient.
+**A person answers within two weeks.** One real person does this beside a job, so please be patient.
 
 There is no e-mail address and no phone number. If somebody gives you one in our name, it is not us.
