@@ -50,7 +50,7 @@ $ node command/main.ts app retire fees
 
 You sign in as Leila, who does not exist. Then you see what a new app would get, who agreed to a database and what it costs, and a no that says what to do.
 
-**All of it, on a machine of yours.** The guide stands in [clusters](https://github.com/pavedroads/clusters). It needs Linux with Docker and KVM, and room for two virtual machines: 22 GB of memory and 14 threads. It installs nothing and opens no port. Nobody but us has followed it yet, so it may fail for you. Please tell us when it does.
+**All of it, on a machine of yours.** The guide stands in [clusters](https://github.com/pavedroads/clusters). It needs Linux with Docker and KVM, and room for two virtual machines: 24 GB of memory, 14 threads and 60 GB of disk. It installs nothing and opens no port. Nobody but us has followed it yet, so it may fail for you. Please tell us when it does.
 
 ## Where is what
 
