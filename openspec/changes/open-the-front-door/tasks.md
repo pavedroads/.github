@@ -4,7 +4,7 @@
 
 - [ ] 1.1 Open a pull request and an issue with an account that is not in the organisation. The owner has to lend one. See that our pages and forms show up in a repository that has none, and that no workflow runs before somebody has said yes, also on the second pull request. Open: it waits for an account that is not in the organisation.
 - [ ] 1.2 Send a private report with the same account. See that Security can read it, that an ordinary member and somebody without an account can't, and write down who is told and how soon. Open: it waits for the same account.
-- [ ] 1.3 While nothing in the demo has to be kept, take it away with its data, so that nothing of ours is left on its machine. Start it again from what is public, without any sign-in of ours. See that merchant-app opens, or write down what is missing, and measure time, memory and how much it fetches. Open: the demo is being built on that machine.
+- [ ] 1.3 While nothing in the demo has to be kept, take it away with its data, so that nothing of ours is left on its machine. Start it again from what is public, without any sign-in of ours. See that merchant-app opens, or write down what is missing, and measure time, memory and how much it fetches. Open: the demo runs on that machine and is in use, so nobody has taken it away and started it again from what is public.
 
 ## 2. The pages
 
@@ -22,7 +22,7 @@
 
 - [ ] 4.1 By hand, by everybody with a real account, before their first merge: hide their own e-mail address in GitHub's settings. See that a merge in a test repository shows GitHub's address in its place, and that the page "Somebody joins" in `team-platform/org/` asks for it. Open: it waits for the owner and for everybody who comes later.
 - [ ] 4.2 Agree with `workflows/app-build` on what `repository.yml` has to find, and write the page that says what to do when it refuses, also how to mend a commit that carries a personal e-mail address. The tests pass for an address from a private network, an e-mail address in a file and one behind a commit, and a key, for the invented people and the demo's own networks, and for a log that does not repeat what was found. Open: the check and its page are there, in `workflows`. The one for the commit with a personal address was not tried here.
-- [ ] 4.3 Bring that check into every repository, with the shared build where an app or a tool lives. Put an invented key into a branch of each kind, and see that all refuse it, that nobody can merge it once `main` asks for `approval` (`org/github-settings`), and that a team's wiki tells afterwards. Open: not every repository calls it yet.
+- [ ] 4.3 Bring that check into every repository, with the shared build where an app or a tool lives. Put an invented key into a branch of each kind, and see that all refuse it, that nobody can merge it once `main` asks for `approval` (`org/github-settings`), and that a team's wiki tells afterwards. Every repository of ours calls it since 25 December. Open: an invented key in a branch of each kind, and a `main` that asks for `approval` in more than the five apps and `deployments`.
 - [ ] 4.4 Put `LICENSE` into every public repository that we make by hand, and see that the starter code brings it into the others. Take it out of a test repository, and see that its team gets one card within the hour, and no second one an hour later. Open: every public repository has its licence, and a test looks with each change here. The card within the hour is missing.
 
 ## 5. Open the door
