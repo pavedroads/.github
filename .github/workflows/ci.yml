@@ -8,6 +8,11 @@ on:
 permissions: {}
 
 jobs:
+  # What every repository of ours goes through: nothing private, no workflow that a stranger could misuse, no link that leads nowhere.
+  repository:
+    uses: pavedroads/workflows/.github/workflows/repository.yml@v1.0.0
+    permissions: {contents: read}
+
   pages:
     runs-on: ubuntu-26.04
     timeout-minutes: 5
