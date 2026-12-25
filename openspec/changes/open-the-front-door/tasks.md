@@ -16,14 +16,14 @@
 ## 3. The forms
 
 - [ ] 3.1 Write the three forms. See that GitHub refuses each one while a needed line is empty, and that a wish has to say who would use it and how often. Open: a test sees that these lines are a must in the forms. Nobody has sent an empty one on GitHub yet.
-- [x] 3.2 Look for repositories with a form of their own. The check names each one, because ours do not show there. Seen on 25 December: a test asks for all of them, each week too. None has a form of its own.
+- [x] 3.2 Look for repositories with a form of their own. The check names each one, because ours do not show there. Seen on 25 December: a test asks for all of them with each change here. None has a form of its own. It should look each Monday too, and no Monday has come yet.
 
 ## 4. What every repository needs
 
 - [ ] 4.1 By hand, by everybody with a real account, before their first merge: hide their own e-mail address in GitHub's settings. See that a merge in a test repository shows GitHub's address in its place, and that the page "Somebody joins" in `team-platform/org/` asks for it. Open: it waits for the owner and for everybody who comes later.
 - [ ] 4.2 Agree with `workflows/app-build` on what `repository.yml` has to find, and write the page that says what to do when it refuses, also how to mend a commit that carries a personal e-mail address. The tests pass for an address from a private network, an e-mail address in a file and one behind a commit, and a key, for the invented people and the demo's own networks, and for a log that does not repeat what was found. Open: the check and its page are there, in `workflows`. The one for the commit with a personal address was not tried here.
 - [ ] 4.3 Bring that check into every repository, with the shared build where an app or a tool lives. Put an invented key into a branch of each kind, and see that all refuse it, that nobody can merge it once `main` asks for `approval` (`org/github-settings`), and that a team's wiki tells afterwards. Open: not every repository calls it yet.
-- [ ] 4.4 Put `LICENSE` into every public repository that we make by hand, and see that the starter code brings it into the others. Take it out of a test repository, and see that its team gets one card within the hour, and no second one an hour later. Open: every public repository has its licence, and a test looks each week. The card within the hour is missing.
+- [ ] 4.4 Put `LICENSE` into every public repository that we make by hand, and see that the starter code brings it into the others. Take it out of a test repository, and see that its team gets one card within the hour, and no second one an hour later. Open: every public repository has its licence, and a test looks with each change here. The card within the hour is missing.
 
 ## 5. Open the door
 
