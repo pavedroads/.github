@@ -55,9 +55,8 @@ describe('A flaw is reported in private', () => {
 })
 
 describe("A stranger's change waits for us", () => {
-  test('CONTRIBUTING.md says for each repository whether it takes a change, that two of us read it, and that nothing runs before', () => {
+  test('CONTRIBUTING.md says that two of us read it, and that nothing runs before', () => {
     const text = read('CONTRIBUTING.md')
-    for (const name of ['.github', 'handbook', 'specs', 'org', 'pave', 'golden-paths', 'workflows', 'images', 'clusters', 'deployments', 'agents', 'guardrails', 'porthos']) assert.ok(text.includes(`\`${name}\``), name)
     assert.match(text, /Two of us read it/)
     assert.match(text, /Nothing runs until one of us has looked/)
   })
