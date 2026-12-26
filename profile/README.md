@@ -56,6 +56,15 @@ You sign in as Leila, who does not exist. The small program signs you in by itse
 
 `npm ci` says a few times that it skips an integrity check. It means our own packages. npm takes them from GitHub by the number of a commit, and such a number belongs to exactly one content.
 
+**One app, with the real command.** [Download `pave`](https://github.com/pavedroads/platform-pave/blob/main/docs/install.md), one file for Linux, a Mac or Windows. Then start one of our apps with it:
+
+```console
+$ git clone https://github.com/pavedroads/product-web-merchant-app && cd product-web-merchant-app
+$ pave app run
+```
+
+That needs Git, Docker and Node 26, and no sign-in. The other commands need a platform, and none of ours answers on the internet.
+
 **The five apps, with a shop that you can click through.** You need Node 26, Docker with Compose, and about 600 MB of free memory. Nobody has tried it on anything but Linux:
 
 ```console
