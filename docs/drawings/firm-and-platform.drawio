@@ -68,10 +68,13 @@
      <mxGeometry x="600" y="10" width="504" height="24" as="geometry" />
     </mxCell>
     <UserObject label="&lt;b&gt;The last check&lt;/b&gt;&amp;nbsp; no app starts unsigned" link="https://github.com/pavedroads/platform-clusters/tree/main/rules" id="last-check">
-     <mxCell style="rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#DDD3F5;strokeColor=#6B52B0;strokeWidth=2;align=left;verticalAlign=middle;spacing=0;spacingLeft=20;fontFamily=Helvetica;fontSize=17;fontColor=#4B3785;fontStyle=0;" vertex="1" parent="platform">
+     <mxCell style="rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#FCE7B2;strokeColor=#A87606;strokeWidth=2;align=left;verticalAlign=middle;spacing=0;spacingLeft=20;fontFamily=Helvetica;fontSize=17;fontColor=#6B4A00;fontStyle=0;" vertex="1" parent="platform">
       <mxGeometry x="14" y="44" width="1092" height="36" as="geometry" />
      </mxCell>
     </UserObject>
+    <mxCell id="last-check-in" value="platform-clusters" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Courier New;fontSize=17;fontColor=#6B4A00;fontStyle=0;" vertex="1" parent="platform">
+     <mxGeometry x="906" y="50" width="186" height="24" as="geometry" />
+    </mxCell>
     <UserObject label="&lt;b style=&quot;font-size:21px;color:#1D4F78&quot;&gt;OpenRiti&lt;/b&gt;&lt;br&gt;not made by us, runs our apps: &lt;font face=&quot;Courier New&quot; style=&quot;font-size:15.64px&quot;&gt;platform-clusters&lt;/font&gt;" link="https://github.com/pavedroads/platform-clusters" id="openriti">
      <mxCell style="shape=label;rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#E9F1FA;strokeColor=#86A8C6;strokeWidth=2;align=left;verticalAlign=middle;spacing=10;spacingLeft=48;spacingRight=0;fontFamily=Helvetica;fontSize=17;fontColor=#3C566E;fontStyle=0;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMxRjVDOEMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIuODMgMi4xOGEyIDIgMCAwIDAtMS42NiAwTDIuNiA2LjA4YTEgMSAwIDAgMCAwIDEuODNsOC41OCAzLjkxYTIgMiAwIDAgMCAxLjY2IDBsOC41OC0zLjlhMSAxIDAgMCAwIDAtMS44M3oiIC8+IDxwYXRoIGQ9Ik0yIDEyYTEgMSAwIDAgMCAuNTguOTFsOC42IDMuOTFhMiAyIDAgMCAwIDEuNjUgMGw4LjU4LTMuOUExIDEgMCAwIDAgMjIgMTIiIC8+IDxwYXRoIGQ9Ik0yIDE3YTEgMSAwIDAgMCAuNTguOTFsOC42IDMuOTFhMiAyIDAgMCAwIDEuNjUgMGw4LjU4LTMuOUExIDEgMCAwIDAgMjIgMTciIC8+PC9zdmc+;imageWidth=30;imageHeight=30;imageAlign=left;imageVerticalAlign=middle;" vertex="1" parent="platform">
       <mxGeometry x="278" y="90" width="564" height="62" as="geometry" />
