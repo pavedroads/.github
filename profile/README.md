@@ -8,6 +8,10 @@ A team describes its app in one short file and asks with one command, `pave`. Th
 
 **Begin here: [the handbook](https://pavedroads.github.io/company-handbook/).** It has a page for somebody who is new, for somebody who has something to finish, and for somebody who wants to know why.
 
+![An invented payments firm with its five apps stands on a real developer platform. A product team writes code and one file, and asks with one command. An approver says yes. The platform builds, checks, signs and runs the app, and a last check lets no app start unsigned.](../docs/drawings/firm-and-platform.png)
+
+*Its source is [firm-and-platform.drawio](../docs/drawings/firm-and-platform.drawio), and [this is how to change it](https://pavedroads.github.io/company-handbook/do/change-a-drawing/).*
+
 [![The page of the app refunds in the portal. At its top something waits for a yes. Version 1.1.0 runs in production, and 1.2.1 in staging and development. 99.97% of its calls were answered without an error, and the goal is 99.9%. A curve shows its calls since six in the morning, and a red dot for 5 that failed. It is made of api with 3 copies, sender with 2 copies, a database and a topic, and it costs £38 a month.](https://raw.githubusercontent.com/pavedroads/company-handbook/09147a72181859a099baf1e423931afb8156b6c8/docs/pictures/portal-refunds.webp)](https://pavedroads.github.io/company-handbook/look-up/what-runs-today/#what-it-looks-like)
 
 *One app in the portal, on 25 December 2026 at 09:10. The firm is invented, programs play its customers, and nobody gets a bill. The 5 calls that failed are from two trials, in which we broke something on purpose. [More pictures of what runs](https://pavedroads.github.io/company-handbook/look-up/what-runs-today/#what-it-looks-like)*
@@ -23,7 +27,7 @@ A team describes its app in one short file and asks with one command, `pave`. Th
 | Invented | Real |
 |---|---|
 | the firm, its people and its customers | the code, under the [MIT licence](https://github.com/pavedroads/.github/blob/main/LICENSE) |
-| the bank and the card processor: two small programs of ours | the clusters, on one computer |
+| the bank and the card processor: a small program of ours | the clusters, on one computer |
 | every payment | the signatures, and the locks that check them |
 
 One real person owns all of this today. Nearly all of it was put in place in one night, from 24 to 25 December 2026, through one account, so no second real person has read it yet. Where a rule asks for two people, the change says "no second person". We would rather show that than hide it.
