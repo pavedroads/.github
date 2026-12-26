@@ -1,0 +1,180 @@
+<mxfile host="app.diagrams.net" type="device">
+ <diagram id="front-door" name="Written once, shown in every repository">
+  <mxGraphModel dx="1200" dy="903" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="903" background="#FFFFFF" math="0" shadow="0">
+   <root>
+    <object label="" icons="Lucide, https://lucide.dev/license (ISC, Copyright (c) Lucide Icons and Contributors, and for some icons MIT, Copyright (c) 2013-present Cole Bemis)" id="0">
+     <mxCell />
+    </object>
+    <mxCell id="1" parent="0" />
+    <mxCell id="paper" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=none;locked=1;pointerEvents=0;" vertex="1" parent="1">
+     <mxGeometry x="0" y="0" width="1200" height="903" as="geometry" />
+    </mxCell>
+    <mxCell id="bar" value="" style="rounded=1;absoluteArcSize=1;arcSize=6;fillColor=#D4A017;strokeColor=none;" vertex="1" parent="1">
+     <mxGeometry x="40" y="30" width="8" height="40" as="geometry" />
+    </mxCell>
+    <mxCell id="title" value="Written once, shown in every repository" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=30;fontColor=#172235;fontStyle=1;" vertex="1" parent="1">
+     <mxGeometry x="62" y="26" width="581.611" height="48" as="geometry" />
+    </mxCell>
+    <mxCell id="view" value=".GITHUB · LOGICAL VIEW" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=17;fontColor=#6B7886;fontStyle=1;" vertex="1" parent="1">
+     <mxGeometry x="942.652" y="26" width="217.348" height="48" as="geometry" />
+    </mxCell>
+    <mxCell id="here" value="THIS REPOSITORY" style="rounded=1;absoluteArcSize=1;arcSize=16;html=1;whiteSpace=wrap;container=1;collapsible=0;recursiveResize=0;fillColor=#FFF5DB;strokeColor=#D9B24A;strokeWidth=2;align=left;verticalAlign=top;spacing=0;spacingLeft=46;spacingTop=7;spacingRight=10;fontFamily=Helvetica;fontSize=17;fontColor=#6B4A00;fontStyle=1;" vertex="1" parent="1">
+     <mxGeometry x="40" y="100" width="390" height="695" as="geometry" />
+    </mxCell>
+    <mxCell id="here-icon" value="" style="shape=image;html=1;aspect=fixed;imageAspect=1;strokeColor=none;fillColor=none;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNBODc2MDYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTggMTlhNSA1IDAgMCAxLTUtNXY4IiAvPiA8cGF0aCBkPSJNOSAyMEg0YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDMuOWEyIDIgMCAwIDEgMS42OS45bC44MSAxLjJhMiAyIDAgMCAwIDEuNjcuOUgyMGEyIDIgMCAwIDEgMiAydjUiIC8+IDxjaXJjbGUgY3g9IjEzIiBjeT0iMTIiIHI9IjIiIC8+IDxjaXJjbGUgY3g9IjIwIiBjeT0iMTkiIHI9IjIiIC8+PC9zdmc+;" vertex="1" parent="here">
+     <mxGeometry x="15" y="10" width="22" height="22" as="geometry" />
+    </mxCell>
+    <UserObject label="&lt;b style=&quot;font-size:19px;color:#6B4A00;font-family:Courier New&quot;&gt;profile/README.md&lt;/b&gt;&lt;br&gt;the first page" link="https://github.com/pavedroads/.github/blob/main/profile/README.md" id="first">
+     <mxCell style="rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#FFF5DB;strokeColor=#D9B24A;strokeWidth=2;align=left;verticalAlign=middle;spacing=10;spacingLeft=4;spacingRight=0;fontFamily=Helvetica;fontSize=17;fontColor=#6A5522;fontStyle=0;" vertex="1" parent="here">
+      <mxGeometry x="14" y="44" width="362" height="64" as="geometry" />
+     </mxCell>
+    </UserObject>
+    <UserObject label="SHOWN EVERYWHERE" covers="*.md !README.md" id="shown">
+     <mxCell style="rounded=1;absoluteArcSize=1;arcSize=16;html=1;whiteSpace=wrap;container=1;collapsible=0;recursiveResize=0;fillColor=#FFFFFF;strokeColor=#CBD5DE;strokeWidth=2;align=left;verticalAlign=top;spacing=0;spacingLeft=46;spacingTop=7;spacingRight=10;fontFamily=Helvetica;fontSize=17;fontColor=#172235;fontStyle=1;" vertex="1" parent="here">
+      <mxGeometry x="14" y="126" width="362" height="477" as="geometry" />
+     </mxCell>
+    </UserObject>
+    <mxCell id="shown-icon" value="" style="shape=image;html=1;aspect=fixed;imageAspect=1;strokeColor=none;fillColor=none;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM1MjYwNzAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHg9IjgiIHk9IjgiIHJ4PSIyIiByeT0iMiIgLz4gPHBhdGggZD0iTTQgMTZjLTEuMSAwLTItLjktMi0yVjRjMC0xLjEuOS0yIDItMmgxMGMxLjEgMCAyIC45IDIgMiIgLz48L3N2Zz4=;" vertex="1" parent="shown">
+     <mxGeometry x="15" y="10" width="22" height="22" as="geometry" />
+    </mxCell>
+    <UserObject label="&lt;b style=&quot;font-size:19px;color:#6B4A00;font-family:Courier New&quot;&gt;.github/ISSUE_TEMPLATE&lt;/b&gt;&lt;br&gt;forms: a question,&lt;br&gt;something is wrong, a wish" link="https://github.com/pavedroads/.github/tree/main/.github/ISSUE_TEMPLATE" covers=".github/ISSUE_TEMPLATE/*.yml !.github/ISSUE_TEMPLATE/config.yml" id="forms">
+     <mxCell style="rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#FFF5DB;strokeColor=#D9B24A;strokeWidth=2;align=left;verticalAlign=middle;spacing=10;spacingLeft=4;spacingRight=0;fontFamily=Helvetica;fontSize=17;fontColor=#6A5522;fontStyle=0;" vertex="1" parent="shown">
+      <mxGeometry x="12" y="44" width="338" height="84" as="geometry" />
+     </mxCell>
+    </UserObject>
+    <UserObject label="&lt;b style=&quot;font-size:19px;color:#6B4A00;font-family:Courier New&quot;&gt;SECURITY.md&lt;/b&gt;&lt;br&gt;how to tell us about a flaw" link="https://github.com/pavedroads/.github/blob/main/SECURITY.md" id="security">
+     <mxCell style="rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#FFF5DB;strokeColor=#D9B24A;strokeWidth=2;align=left;verticalAlign=middle;spacing=10;spacingLeft=4;spacingRight=0;fontFamily=Helvetica;fontSize=17;fontColor=#6A5522;fontStyle=0;" vertex="1" parent="shown">
+      <mxGeometry x="12" y="137" width="338" height="58" as="geometry" />
+     </mxCell>
+    </UserObject>
+    <UserObject label="&lt;b style=&quot;font-size:19px;color:#6B4A00;font-family:Courier New&quot;&gt;CONTRIBUTING.md&lt;/b&gt;&lt;br&gt;how to propose a change" link="https://github.com/pavedroads/.github/blob/main/CONTRIBUTING.md" id="contributing">
+     <mxCell style="rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#FFF5DB;strokeColor=#D9B24A;strokeWidth=2;align=left;verticalAlign=middle;spacing=10;spacingLeft=4;spacingRight=0;fontFamily=Helvetica;fontSize=17;fontColor=#6A5522;fontStyle=0;" vertex="1" parent="shown">
+      <mxGeometry x="12" y="204" width="338" height="58" as="geometry" />
+     </mxCell>
+    </UserObject>
+    <UserObject label="&lt;b style=&quot;font-size:19px;color:#6B4A00;font-family:Courier New&quot;&gt;pull_request_template.md&lt;/b&gt;&lt;br&gt;what a pull request has to say" link="https://github.com/pavedroads/.github/blob/main/.github/pull_request_template.md" id="template">
+     <mxCell style="rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#FFF5DB;strokeColor=#D9B24A;strokeWidth=2;align=left;verticalAlign=middle;spacing=10;spacingLeft=4;spacingRight=0;fontFamily=Helvetica;fontSize=17;fontColor=#6A5522;fontStyle=0;" vertex="1" parent="shown">
+      <mxGeometry x="12" y="271" width="338" height="58" as="geometry" />
+     </mxCell>
+    </UserObject>
+    <UserObject label="&lt;b style=&quot;font-size:19px;color:#6B4A00;font-family:Courier New&quot;&gt;SUPPORT.md&lt;/b&gt;&lt;br&gt;where to ask" link="https://github.com/pavedroads/.github/blob/main/SUPPORT.md" id="support">
+     <mxCell style="rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#FFF5DB;strokeColor=#D9B24A;strokeWidth=2;align=left;verticalAlign=middle;spacing=10;spacingLeft=4;spacingRight=0;fontFamily=Helvetica;fontSize=17;fontColor=#6A5522;fontStyle=0;" vertex="1" parent="shown">
+      <mxGeometry x="12" y="338" width="338" height="58" as="geometry" />
+     </mxCell>
+    </UserObject>
+    <UserObject label="&lt;b style=&quot;font-size:19px;color:#6B4A00;font-family:Courier New&quot;&gt;CODE_OF_CONDUCT.md&lt;/b&gt;&lt;br&gt;how we treat each other" link="https://github.com/pavedroads/.github/blob/main/CODE_OF_CONDUCT.md" id="conduct">
+     <mxCell style="rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#FFF5DB;strokeColor=#D9B24A;strokeWidth=2;align=left;verticalAlign=middle;spacing=10;spacingLeft=4;spacingRight=0;fontFamily=Helvetica;fontSize=17;fontColor=#6A5522;fontStyle=0;" vertex="1" parent="shown">
+      <mxGeometry x="12" y="405" width="338" height="58" as="geometry" />
+     </mxCell>
+    </UserObject>
+    <UserObject label="&lt;b style=&quot;font-size:19px;color:#6B4A00;font-family:Courier New&quot;&gt;check/&lt;/b&gt;&lt;br&gt;refuses a link that leads nowhere" link="https://github.com/pavedroads/.github/tree/main/check" id="check">
+     <mxCell style="rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#FFF5DB;strokeColor=#D9B24A;strokeWidth=2;align=left;verticalAlign=middle;spacing=10;spacingLeft=4;spacingRight=0;fontFamily=Helvetica;fontSize=17;fontColor=#6A5522;fontStyle=0;" vertex="1" parent="here">
+      <mxGeometry x="14" y="619" width="362" height="62" as="geometry" />
+     </mxCell>
+    </UserObject>
+    <mxCell id="organisation" value="&lt;b style=&quot;font-size:21px;color:#172235&quot;&gt;The organisation&lt;/b&gt;&lt;br&gt;its page on GitHub" style="rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#F2F4F6;strokeColor=#C9D3DB;strokeWidth=2;align=left;verticalAlign=middle;spacing=10;spacingLeft=4;spacingRight=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="1">
+     <mxGeometry x="566" y="144" width="216" height="64" as="geometry" />
+    </mxCell>
+    <mxCell id="others" value="&lt;b style=&quot;font-size:21px;color:#172235&quot;&gt;Every other repository&lt;/b&gt;&lt;br&gt;that has none of its own" style="rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#F2F4F6;strokeColor=#C9D3DB;strokeWidth=2;align=left;verticalAlign=middle;spacing=10;spacingLeft=4;spacingRight=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="1">
+     <mxGeometry x="566" y="226" width="216" height="477" as="geometry" />
+    </mxCell>
+    <mxCell id="visitor" value="&lt;b style=&quot;font-size:21px;color:#172235&quot;&gt;A visitor&lt;/b&gt;&lt;br&gt;from outside" style="shape=label;rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#8594A5;strokeWidth=2;dashed=1;dashPattern=8 6;align=left;verticalAlign=middle;spacing=10;spacingLeft=48;spacingRight=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM1MjYwNzAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTkgMjF2LTJhNCA0IDAgMCAwLTQtNEg5YTQgNCAwIDAgMC00IDR2MiIgLz4gPGNpcmNsZSBjeD0iMTIiIGN5PSI3IiByPSI0IiAvPjwvc3ZnPg==;imageWidth=30;imageHeight=30;imageAlign=left;imageVerticalAlign=middle;" vertex="1" parent="1">
+     <mxGeometry x="946" y="144" width="214" height="64" as="geometry" />
+    </mxCell>
+    <mxCell id="sends" value="THEY CAN SEND" style="rounded=1;absoluteArcSize=1;arcSize=16;html=1;whiteSpace=wrap;container=1;collapsible=0;recursiveResize=0;fillColor=#F2F4F6;strokeColor=#C9D3DB;strokeWidth=2;align=left;verticalAlign=top;spacing=0;spacingLeft=46;spacingTop=7;spacingRight=10;fontFamily=Helvetica;fontSize=17;fontColor=#172235;fontStyle=1;" vertex="1" parent="1">
+     <mxGeometry x="946" y="226" width="214" height="477" as="geometry" />
+    </mxCell>
+    <mxCell id="sends-icon" value="" style="shape=image;html=1;aspect=fixed;imageAspect=1;strokeColor=none;fillColor=none;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM1MjYwNzAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTAuMDMgMTUuNzZhMyAzIDAgMCAwLTEuOC0xLjhsLTUuNzEtMi4wOGExIDEgMCAwIDEgLjEtMS44bDE3LTdhMSAxIDAgMCAxIDEuMyAxLjNsLTcgMTdhMSAxIDAgMCAxLTEuODYtLjA0eiIgLz4gPHBhdGggZD0iTTIwLjcgMy4zIDkuMzQgMTQuNjYiIC8+PC9zdmc+;" vertex="1" parent="sends">
+     <mxGeometry x="15" y="10" width="22" height="22" as="geometry" />
+    </mxCell>
+    <mxCell id="issue" value="&lt;b style=&quot;font-size:21px;color:#172235&quot;&gt;An issue&lt;/b&gt;&lt;br&gt;public" style="rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#CBD5DE;strokeWidth=2;align=left;verticalAlign=middle;spacing=10;spacingLeft=4;spacingRight=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="sends">
+     <mxGeometry x="14" y="46" width="186" height="118" as="geometry" />
+    </mxCell>
+    <mxCell id="report" value="&lt;b style=&quot;font-size:21px;color:#172235&quot;&gt;A private report&lt;/b&gt;&lt;br&gt;about a flaw" style="rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#CBD5DE;strokeWidth=2;align=left;verticalAlign=middle;spacing=10;spacingLeft=4;spacingRight=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="sends">
+     <mxGeometry x="14" y="188" width="186" height="118" as="geometry" />
+    </mxCell>
+    <mxCell id="pull" value="&lt;b style=&quot;font-size:21px;color:#172235&quot;&gt;A pull request&lt;/b&gt;&lt;br&gt;where we take one.&lt;br&gt;Nothing runs until&lt;br&gt;one of us has looked" style="rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#CBD5DE;strokeWidth=2;align=left;verticalAlign=middle;spacing=10;spacingLeft=4;spacingRight=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="sends">
+     <mxGeometry x="14" y="330" width="186" height="133" as="geometry" />
+    </mxCell>
+    <mxCell id="first-to-organisation" value="shown there" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=14;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=12;strokeColor=#5B6B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#4A5868;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="first" target="organisation">
+     <mxGeometry relative="1" as="geometry" x="0.08" y="0">
+      <mxPoint x="0" y="0" as="offset" />
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="shown-to-others" value="shown there" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=14;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=12;strokeColor=#A87606;strokeWidth=4;endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#4A5868;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="shown" target="others">
+     <mxGeometry relative="1" as="geometry" x="0" y="0">
+      <mxPoint x="0" y="0" as="offset" />
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="visitor-to-organisation" value="opens" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=14;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=12;strokeColor=#5B6B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;exitX=0;exitY=0.3;exitDx=0;exitDy=0;entryX=1;entryY=0.3;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#4A5868;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="visitor" target="organisation">
+     <mxGeometry relative="1" as="geometry" x="0" y="0">
+      <mxPoint x="0" y="0" as="offset" />
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="visitor-to-others" value="opens" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=14;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=12;strokeColor=#5B6B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.0628931;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#4A5868;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="visitor" target="others">
+     <mxGeometry relative="1" as="geometry" x="0.5" y="0">
+      <Array as="points">
+       <mxPoint x="864" y="195.2" />
+       <mxPoint x="864" y="256" />
+      </Array>
+      <mxPoint x="0" y="0" as="offset" />
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="others-to-issue" value="a form" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=14;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=12;strokeColor=#5B6B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;exitX=1;exitY=0.220126;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#4A5868;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="others" target="issue">
+     <mxGeometry relative="1" as="geometry" x="-0.08" y="0">
+      <mxPoint x="0" y="0" as="offset" />
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="others-to-report" value="&lt;font face=&quot;Courier New&quot; style=&quot;font-size:15.64px&quot;&gt;SECURITY.md&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=14;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=12;strokeColor=#5B6B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;exitX=1;exitY=0.51782;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#4A5868;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="others" target="report">
+     <mxGeometry relative="1" as="geometry" x="-0.08" y="0">
+      <mxPoint x="0" y="0" as="offset" />
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="others-to-pull" value="&lt;font face=&quot;Courier New&quot; style=&quot;font-size:15.64px&quot;&gt;CONTRIBUTING.md&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=14;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=12;strokeColor=#5B6B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;exitX=1;exitY=0.831237;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#4A5868;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="others" target="pull">
+     <mxGeometry relative="1" as="geometry" x="-0.08" y="0">
+      <mxPoint x="0" y="0" as="offset" />
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="says" value="Write it here once, and GitHub shows it in every repository without its own." style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=22;fontColor=#172235;fontStyle=2;" vertex="1" parent="1">
+     <mxGeometry x="40" y="821" width="1120" height="30" as="geometry" />
+    </mxCell>
+    <mxCell id="key-0" value="" style="rounded=1;absoluteArcSize=1;arcSize=6;fillColor=#FFF5DB;strokeColor=#D9B24A;strokeWidth=2;" vertex="1" parent="1">
+     <mxGeometry x="164.22" y="865" width="20" height="18" as="geometry" />
+    </mxCell>
+    <mxCell id="key-0-says" value="Team Platform" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="1">
+     <mxGeometry x="194.22" y="863" width="115.592" height="22" as="geometry" />
+    </mxCell>
+    <mxCell id="key-1" value="" style="rounded=1;absoluteArcSize=1;arcSize=6;fillColor=#F2F4F6;strokeColor=#C9D3DB;strokeWidth=2;" vertex="1" parent="1">
+     <mxGeometry x="331.812" y="865" width="20" height="18" as="geometry" />
+    </mxCell>
+    <mxCell id="key-1-says" value="GitHub and others" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="1">
+     <mxGeometry x="361.812" y="863" width="143.971" height="22" as="geometry" />
+    </mxCell>
+    <mxCell id="key-2" value="" style="rounded=1;absoluteArcSize=1;arcSize=6;fillColor=#FFFFFF;strokeColor=#8594A5;strokeWidth=2;dashed=1;dashPattern=4 3;" vertex="1" parent="1">
+     <mxGeometry x="527.782" y="865" width="20" height="18" as="geometry" />
+    </mxCell>
+    <mxCell id="key-2-says" value="Outside the firm" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="1">
+     <mxGeometry x="557.782" y="863" width="125.99" height="22" as="geometry" />
+    </mxCell>
+    <mxCell id="key-3" value="" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=5;html=1;strokeColor=#5B6B80;strokeWidth=2.5;">
+     <mxGeometry relative="1" as="geometry">
+      <mxPoint x="705.772" y="874" as="sourcePoint" />
+      <mxPoint x="745.772" y="874" as="targetPoint" />
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="key-3-says" value="where it leads" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="1">
+     <mxGeometry x="753.772" y="863" width="110.893" height="22" as="geometry" />
+    </mxCell>
+    <mxCell id="key-4" value="" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=5;html=1;strokeColor=#A87606;strokeWidth=3.5;">
+     <mxGeometry relative="1" as="geometry">
+      <mxPoint x="886.665" y="874" as="sourcePoint" />
+      <mxPoint x="926.665" y="874" as="targetPoint" />
+     </mxGeometry>
+    </mxCell>
+    <mxCell id="key-4-says" value="one file for all" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="1">
+     <mxGeometry x="934.665" y="863" width="107.115" height="22" as="geometry" />
+    </mxCell>
+   </root>
+  </mxGraphModel>
+ </diagram>
+</mxfile>

@@ -4,6 +4,8 @@
 
 A repository called `.github` is special on GitHub. Its pages and forms show up in every repository of the organisation that has none of its own, and `profile/README.md` is the organisation's first page. We have 23 public repositories, one real person who answers, and readers who may come from anywhere.
 
+![The pages and forms of this repository are written once. GitHub shows them in every other repository that has none of its own, and the first page on the page of the organisation. From there a visitor can send an issue, a private report about a flaw or, where we take one, a pull request.](../../../docs/drawings/front-door.png)
+
 ## Goals / Non-Goals
 
 - Goals: a stranger knows in one minute what this is, and nothing they send can do harm or get lost.

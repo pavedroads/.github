@@ -61,3 +61,15 @@ Every public repository SHALL have the MIT licence as its own file. The hourly c
 #### Scenario: One was forgotten
 - **WHEN** a new repository has no `LICENSE`
 - **THEN** within the hour its team has a card about it
+
+### Requirement: One drawing shows the firm and its platform
+
+The first page SHALL show one drawing below the line that says where to begin: what customers use, what a team writes, and what the platform does with it. It SHALL name every app of ours that is not there for practice, and every team that has one. The check SHALL refuse a change while the drawing lacks one of them.
+
+#### Scenario: A sixth app
+- **WHEN** `company-org` has a line for a sixth app, and somebody opens a pull request here
+- **THEN** the check is red, and names the app that the drawing lacks
+
+#### Scenario: A visitor looks for one minute
+- **WHEN** somebody who has never heard of us looks at the drawing for one minute
+- **THEN** they can say what a team writes, what the platform does, and what customers use

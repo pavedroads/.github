@@ -14,6 +14,8 @@ A task gets its tick when its whole test has passed. Each open one says what is 
 - [x] 2.2 Write `CONTRIBUTING.md`, and the page about how we treat each other, with the way to tell us in private. Compare it with `company-org/repositories.yaml`, and see that it says for each repository whether it takes a change from outside, that two of us read it, and that one of us merges it. No e-mail address stands in it. Seen on 25 December: a test compares it with the list in `company-org` each time, and it was red when one repository was missing.
 - [ ] 2.3 Write `SECURITY.md` and the form for flaws. See that GitHub shows the page above the form in a repository that has none of its own. Open: GitHub shows our page as the security policy of `company-specs`, which has none of its own. The form itself opens only for somebody who is signed in, and nobody has looked at it yet.
 - [x] 2.4 Write a check for every pull request here. The test shows that a dead link, a name with `@`, and a number without "goal" or "measured" are refused. Seen on 25 December: each of the three was refused in a test.
+- [x] 2.5 Draw the firm and its platform for the first page, and for the README what a visitor sees of this repository. A test compares the first drawing with `company-org`. Seen on 26 December: without the box of payouts the test was red, and named it.
+- [ ] 2.6 Let somebody who has never heard of us look at the first drawing for one minute, together with 2.1.
 
 ## 3. The forms
 

@@ -38,6 +38,13 @@ describe('Our other repositories', () => {
     const ofPlatform = all.filter(({ name, team, open }) => open && !name.startsWith('team-') && ['platform', 'security'].includes(team))
     assert.deepEqual(ofPlatform.filter(({ name }) => !text.includes(`\`${name}\``)).map(({ name }) => name), [], 'CONTRIBUTING.md does not say whether these take a change')
   })
+  test('the drawing on the first page names each app of ours, and each team that has one', () => {
+    const drawing = readFileSync(join(import.meta.dirname, '../docs/drawings/firm-and-platform.drawio'), 'utf8')
+    const words = [...drawing.matchAll(/ (?:value|label)="([^"]*)"/g)].flatMap(([, text]) => text!.replace(/&lt;.*?&gt;/g, ' ').toLowerCase().split(/[^a-z-]+/))
+    const apps = all.flatMap(({ name, team }) => { const app = /^product-[a-z]+-(?!practice-)(.+)$/.exec(name)?.[1]; return app ? [{ app, team }] : [] })
+    assert.ok(apps.length > 4)
+    assert.deepEqual([...new Set(apps.flatMap(({ app, team }) => [app, team]))].filter(name => !words.includes(name)), [], 'docs/drawings/firm-and-platform.drawio does not name them')
+  })
   test('none has a form of its own, because ours do not show there then', async () => {
     assert.deepEqual(await where('tree/main/.github/ISSUE_TEMPLATE', 200, all.filter(({ name, open }) => open && name !== '.github')), [])
     assert.notEqual(await answer('https://github.com/pavedroads/.github/tree/main/.github/ISSUE_TEMPLATE'), 404, 'forms do not lie at this address any more, so this test finds nothing')
