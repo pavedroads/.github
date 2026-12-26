@@ -37,7 +37,7 @@ One real person owns all of this today. Nearly all of it was put in place in one
 **In a few minutes, on your computer.** You need Git and Node 26. A small program plays the platform, so nothing real is made or changed:
 
 ```console
-$ git clone https://github.com/pavedroads/platform-pave && cd platform-pave
+$ git clone https://github.com/pavedroads/platform-cli && cd platform-cli
 $ npm ci --ignore-scripts
 $ node command/test/stand-in.ts 7090
 ```
@@ -56,7 +56,7 @@ You sign in as Leila, who does not exist. The small program signs you in by itse
 
 `npm ci` says a few times that it skips an integrity check. It means our own packages. npm takes them from GitHub by the number of a commit, and such a number belongs to exactly one content.
 
-**One app, with the real command.** [Download `pave`](https://github.com/pavedroads/platform-pave/blob/main/docs/install.md), one file for Linux, a Mac or Windows. Then start one of our apps with it:
+**One app, with the real command.** [Download `pave`](https://github.com/pavedroads/platform-cli/blob/main/docs/install.md), one file for Linux, a Mac or Windows. Then start one of our apps with it:
 
 ```console
 $ git clone https://github.com/pavedroads/product-web-merchant-app && cd product-web-merchant-app
@@ -68,11 +68,11 @@ That needs Git, Docker and Node 26, and no sign-in. We tried it on Linux. On a M
 **The five apps, with a shop that you can click through.** You need Node 26, Docker with Compose, and about 600 MB of free memory. Nobody has tried it on anything but Linux:
 
 ```console
-$ git clone https://github.com/pavedroads/platform-golden-paths && cd platform-golden-paths/practice/together
+$ git clone https://github.com/pavedroads/platform-archetypes && cd platform-archetypes/practice/together
 $ npm run up
 ```
 
-The first time it fetches about 2 GB of images. Then it prints the address of `merchant-app`: sign up an invented café, open its till, and pay with a pretend card. [Its page](https://github.com/pavedroads/platform-golden-paths/tree/main/practice/together) says how to let customers come, how to pay the cafés out, and how to see that the books match. `npm run down` takes it all away.
+The first time it fetches about 2 GB of images. Then it prints the address of `merchant-app`: sign up an invented café, open its till, and pay with a pretend card. [Its page](https://github.com/pavedroads/platform-archetypes/tree/main/practice/together) says how to let customers come, how to pay the cafés out, and how to see that the books match. `npm run down` takes it all away.
 
 **All of it, on a machine of yours.** The guide stands in [platform-clusters](https://github.com/pavedroads/platform-clusters). It needs Linux with Docker and KVM, and room for two virtual machines: 26 GB of free memory, 14 threads and 60 GB of free disk. It installs nothing, and opens no port to your network. Nobody but us has followed it yet, so it may fail for you. Please tell us when it does.
 
@@ -82,8 +82,8 @@ The first word of a name says whose it is. `platform-` belongs to the team Platf
 
 | If you want to see | Look at |
 |---|---|
-| how a team asks, and what a no looks like | [platform-pave](https://github.com/pavedroads/platform-pave) |
-| the ready-made ways, and the code an app begins with | [platform-golden-paths](https://github.com/pavedroads/platform-golden-paths) |
+| the command `pave`: how a team asks, and what a no looks like | [platform-cli](https://github.com/pavedroads/platform-cli) |
+| the archetypes that new apps are made from, and the golden paths: the ready-made, safe ways to do a task | [platform-archetypes](https://github.com/pavedroads/platform-archetypes) |
 | the rules that nobody can bypass, and the page where a person approves a release | [security-guardrails](https://github.com/pavedroads/security-guardrails) |
 | how an image is built and signed | [platform-workflows](https://github.com/pavedroads/platform-workflows) |
 | how our scanner looks for flaws in every image, before it goes live and every day after | [security-scanning](https://github.com/pavedroads/security-scanning) |
