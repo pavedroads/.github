@@ -139,40 +139,40 @@
      <mxGeometry x="40" y="821" width="1120" height="30" as="geometry" />
     </mxCell>
     <mxCell id="key-0" value="" style="rounded=1;absoluteArcSize=1;arcSize=6;fillColor=#FFF5DB;strokeColor=#D9B24A;strokeWidth=2;" vertex="1" parent="1">
-     <mxGeometry x="164.22" y="865" width="20" height="18" as="geometry" />
+     <mxGeometry x="143.891" y="865" width="20" height="18" as="geometry" />
     </mxCell>
     <mxCell id="key-0-says" value="Team Platform" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="1">
-     <mxGeometry x="194.22" y="863" width="115.592" height="22" as="geometry" />
+     <mxGeometry x="173.891" y="863" width="115.592" height="22" as="geometry" />
     </mxCell>
     <mxCell id="key-1" value="" style="rounded=1;absoluteArcSize=1;arcSize=6;fillColor=#F2F4F6;strokeColor=#C9D3DB;strokeWidth=2;" vertex="1" parent="1">
-     <mxGeometry x="331.812" y="865" width="20" height="18" as="geometry" />
+     <mxGeometry x="311.482" y="865" width="20" height="18" as="geometry" />
     </mxCell>
     <mxCell id="key-1-says" value="GitHub and others" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="1">
-     <mxGeometry x="361.812" y="863" width="143.971" height="22" as="geometry" />
+     <mxGeometry x="341.482" y="863" width="143.971" height="22" as="geometry" />
     </mxCell>
     <mxCell id="key-2" value="" style="rounded=1;absoluteArcSize=1;arcSize=6;fillColor=#FFFFFF;strokeColor=#8594A5;strokeWidth=2;dashed=1;dashPattern=4 3;" vertex="1" parent="1">
-     <mxGeometry x="527.782" y="865" width="20" height="18" as="geometry" />
+     <mxGeometry x="507.453" y="865" width="20" height="18" as="geometry" />
     </mxCell>
-    <mxCell id="key-2-says" value="Outside the firm" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="1">
-     <mxGeometry x="557.782" y="863" width="125.99" height="22" as="geometry" />
+    <mxCell id="key-2-says" value="Outside the company" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="1">
+     <mxGeometry x="537.453" y="863" width="166.648" height="22" as="geometry" />
     </mxCell>
     <mxCell id="key-3" value="" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=5;html=1;strokeColor=#5B6B80;strokeWidth=2.5;">
      <mxGeometry relative="1" as="geometry">
-      <mxPoint x="705.772" y="874" as="sourcePoint" />
-      <mxPoint x="745.772" y="874" as="targetPoint" />
+      <mxPoint x="726.102" y="874" as="sourcePoint" />
+      <mxPoint x="766.102" y="874" as="targetPoint" />
      </mxGeometry>
     </mxCell>
     <mxCell id="key-3-says" value="where it leads" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="1">
-     <mxGeometry x="753.772" y="863" width="110.893" height="22" as="geometry" />
+     <mxGeometry x="774.102" y="863" width="110.893" height="22" as="geometry" />
     </mxCell>
     <mxCell id="key-4" value="" edge="1" parent="1" style="endArrow=block;endFill=1;endSize=5;html=1;strokeColor=#A87606;strokeWidth=3.5;">
      <mxGeometry relative="1" as="geometry">
-      <mxPoint x="886.665" y="874" as="sourcePoint" />
-      <mxPoint x="926.665" y="874" as="targetPoint" />
+      <mxPoint x="906.994" y="874" as="sourcePoint" />
+      <mxPoint x="946.994" y="874" as="targetPoint" />
      </mxGeometry>
     </mxCell>
     <mxCell id="key-4-says" value="one file for all" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacing=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;" vertex="1" parent="1">
-     <mxGeometry x="934.665" y="863" width="107.115" height="22" as="geometry" />
+     <mxGeometry x="954.994" y="863" width="107.115" height="22" as="geometry" />
     </mxCell>
    </root>
   </mxGraphModel>
