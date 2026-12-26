@@ -7,7 +7,7 @@ A repository called `.github` is special on GitHub. Its pages and forms show up 
 ## Goals / Non-Goals
 
 - Goals: a stranger knows in one minute what this is, and nothing they send can do harm or get lost.
-- Non-goals: teaching the platform (`handbook/pages`), building the demo (`platform-clusters/demo-machine`), and who reads a change (`security-guardrails/approval`).
+- Non-goals: teaching the platform (`company-handbook/pages`), building the demo (`platform-clusters/demo-machine`), and who reads a change (`security-guardrails/approval`).
 
 ## Decisions
 
@@ -19,9 +19,9 @@ A repository called `.github` is special on GitHub. Its pages and forms show up 
 
 **The guide stands in `platform-clusters`,** beside the one command that it explains, and is tried with it. It needs Linux with Docker and KVM, and room for two virtual machines: 22 GB of memory with 12 threads, and 2 GB with 2. Nothing is installed, and no port is opened to a network. The visitor signs in as one of the invented people. The first page has the link, what the machine needs, and the day on which the guide last worked. Looked at: the steps here as well. They would soon differ.
 
-**A stranger's run waits for a yes,** also when that person has helped before. GitHub's usual setting asks only the first time, and one good change is easy to make. The setting is in `org/settings/actions.yaml`. What strangers could start by themselves, such as a run after a comment, starts nowhere (`org/github-settings`).
+**A stranger's run waits for a yes,** also when that person has helped before. GitHub's usual setting asks only the first time, and one good change is easy to make. The setting is in `company-org/settings/actions.yaml`. What strangers could start by themselves, such as a run after a comment, starts nowhere (`company-org/github-settings`).
 
-**No e-mail address stands anywhere.** `org/settings/security.yaml` switches on GitHub's private reports for every public repository, and they need none. Whoever wants to tell us in private how somebody behaved uses the same form. Looked at: an address for Security. It would be one more private thing in public.
+**No e-mail address stands anywhere.** `company-org/settings/security.yaml` switches on GitHub's private reports for every public repository, and they need none. Whoever wants to tell us in private how somebody behaved uses the same form. Looked at: an address for Security. It would be one more private thing in public.
 
 **We promise that nothing private is public, and `platform-workflows` checks it.** `repository.yml` runs on every pull request, inside the shared builds or alone (`platform-workflows/app-build`), and nothing goes in while it is red (`security-guardrails/approval`). In a team's wiki, where nobody has to ask, it can only tell afterwards. It looks for addresses from private networks, for personal e-mail addresses, also behind each commit, and for keys. The addresses of the demo's own networks and the invented people pass. The names of our machines stand on a list outside Git, read before each push. Looked at: one run at night over everything. By then somebody has read it. Porthos, our scanner, reads the whole history as well (`security-scanning/look`).
 

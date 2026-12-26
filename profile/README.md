@@ -6,17 +6,17 @@ Paved Roads is a payments firm that does not exist, with five teams, five apps a
 
 A team describes its app in one short file and asks with one command, `pave`. The platform builds, checks, signs and runs it. The easy way is the safe way.
 
-**Begin here: [the handbook](https://pavedroads.github.io/handbook/).** It has a page for somebody who is new, for somebody who has something to finish, and for somebody who wants to know why.
+**Begin here: [the handbook](https://pavedroads.github.io/company-handbook/).** It has a page for somebody who is new, for somebody who has something to finish, and for somebody who wants to know why.
 
-[![The page of the app refunds in the portal. At its top something waits for a yes. Version 1.1.0 runs in production, and 1.2.1 in staging and development. 99.97% of its calls were answered without an error, and the goal is 99.9%. A curve shows its calls since six in the morning, and a red dot for 5 that failed. It is made of api with 3 copies, sender with 2 copies, a database and a topic, and it costs £38 a month.](https://raw.githubusercontent.com/pavedroads/handbook/09147a72181859a099baf1e423931afb8156b6c8/docs/pictures/portal-refunds.webp)](https://pavedroads.github.io/handbook/look-up/what-runs-today/#what-it-looks-like)
+[![The page of the app refunds in the portal. At its top something waits for a yes. Version 1.1.0 runs in production, and 1.2.1 in staging and development. 99.97% of its calls were answered without an error, and the goal is 99.9%. A curve shows its calls since six in the morning, and a red dot for 5 that failed. It is made of api with 3 copies, sender with 2 copies, a database and a topic, and it costs £38 a month.](https://raw.githubusercontent.com/pavedroads/company-handbook/09147a72181859a099baf1e423931afb8156b6c8/docs/pictures/portal-refunds.webp)](https://pavedroads.github.io/company-handbook/look-up/what-runs-today/#what-it-looks-like)
 
-*One app in the portal, on 25 December 2026 at 09:10. The firm is invented, programs play its customers, and nobody gets a bill. The 5 calls that failed are from two trials, in which we broke something on purpose. [More pictures of what runs](https://pavedroads.github.io/handbook/look-up/what-runs-today/#what-it-looks-like)*
+*One app in the portal, on 25 December 2026 at 09:10. The firm is invented, programs play its customers, and nobody gets a bill. The 5 calls that failed are from two trials, in which we broke something on purpose. [More pictures of what runs](https://pavedroads.github.io/company-handbook/look-up/what-runs-today/#what-it-looks-like)*
 
 ## For whom
 
-- **You build software in a team.** See what a day looks like when nobody has to ask for a server, a right or a password. [Your first day](https://pavedroads.github.io/handbook/learn/)
-- **You run a platform.** Copy what you like. Each decision says what else we looked at, and why not. [Decisions](https://pavedroads.github.io/handbook/decisions/)
-- **You look after security.** Ten rules, each with its reason, its test and the point of PCI DSS that it comes from. [Security in one page](https://pavedroads.github.io/handbook/understand/security-in-one-page/)
+- **You build software in a team.** See what a day looks like when nobody has to ask for a server, a right or a password. [Your first day](https://pavedroads.github.io/company-handbook/learn/)
+- **You run a platform.** Copy what you like. Each decision says what else we looked at, and why not. [Decisions](https://pavedroads.github.io/company-handbook/decisions/)
+- **You look after security.** Ten rules, each with its reason, its test and the point of PCI DSS that it comes from. [Security in one page](https://pavedroads.github.io/company-handbook/understand/security-in-one-page/)
 
 ## What is real, and what is not
 
@@ -28,11 +28,11 @@ A team describes its app in one short file and asks with one command, `pave`. Th
 
 One real person owns all of this today. Nearly all of it was put in place in one night, from 24 to 25 December 2026, through one account, so no second real person has read it yet. Where a rule asks for two people, the change says "no second person". We would rather show that than hide it.
 
-**It is young.** Not everything runs yet, and no team from outside has worked with it. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) is the honest list. A number that we have not measured is called a goal.
+**It is young.** Not everything runs yet, and no team from outside has worked with it. [What runs today](https://pavedroads.github.io/company-handbook/look-up/what-runs-today/) is the honest list. A number that we have not measured is called a goal.
 
 ## Try it
 
-**Now, in your browser.** Follow [a payment of £20](https://pavedroads.github.io/handbook/understand/the-company/) through the firm, then see [how it is built](https://pavedroads.github.io/handbook/understand/how-it-is-built/). There are drawings.
+**Now, in your browser.** Follow [a payment of £20](https://pavedroads.github.io/company-handbook/understand/the-company/) through the firm, then see [how it is built](https://pavedroads.github.io/company-handbook/understand/how-it-is-built/). There are drawings.
 
 **In a few minutes, on your computer.** You need Git and Node 26. A small program plays the platform, so nothing real is made or changed:
 
@@ -78,7 +78,7 @@ The first time it fetches about 2 GB of images. Then it prints the address of `m
 
 ## Where is what
 
-The first word of a name says whose it is. `platform-` belongs to the team Platform and `security-` to the team Security. Behind `product-` stands an app, and behind `team-` the wiki of a team. [Every repository, and what is in it](https://pavedroads.github.io/handbook/look-up/repositories/)
+The first word of a name says whose it is. What belongs to all of us begins with `company-`: the handbook, the files that say who is who (`company-org`), and the contracts between our repositories (`company-specs`). `platform-` is the team Platform, `security-` the team Security, `product-` an app, `team-` the wiki of a team. Only `.github` has nothing in front. [Every repository, and what is in it](https://pavedroads.github.io/company-handbook/look-up/repositories/)
 
 | If you want to see | Look at |
 |---|---|
@@ -88,8 +88,8 @@ The first word of a name says whose it is. `platform-` belongs to the team Platf
 | how an image is built and signed | [platform-workflows](https://github.com/pavedroads/platform-workflows) |
 | how our scanner looks for flaws in every image, before it goes live and every day after | [security-scanning](https://github.com/pavedroads/security-scanning) |
 | the code of an app, such as the one that takes a customer's payment | [product-api-payments](https://github.com/pavedroads/product-api-payments) |
-| who may do what, as files | [org](https://github.com/pavedroads/org) |
-| what the parts promise each other | [specs](https://github.com/pavedroads/specs) |
+| who may do what, as files | [company-org](https://github.com/pavedroads/company-org) |
+| what our repositories promise each other | [company-specs](https://github.com/pavedroads/company-specs) |
 
 ## Ask, propose, warn
 

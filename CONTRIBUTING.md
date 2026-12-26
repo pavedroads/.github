@@ -6,9 +6,9 @@ Anybody may read, copy and propose. Small changes are the best way in: a sentenc
 
 | Repository | A change from outside |
 |---|---|
-| `handbook`, `.github` | yes, please. Also one single word |
-| `platform-agents`, `platform-archetypes`, `platform-cli`, `platform-clusters`, `platform-images`, `platform-workflows`, `security-guardrails`, `security-scanning`, `specs` | yes. For more than a small mending, [open a wish](https://github.com/pavedroads/handbook/issues/new?template=wish.yml) first, so that nobody works for nothing |
-| `org` | no. It says who the people of the firm are |
+| `company-handbook`, `.github` | yes, please. Also one single word |
+| `company-specs`, `platform-agents`, `platform-archetypes`, `platform-cli`, `platform-clusters`, `platform-images`, `platform-workflows`, `security-guardrails`, `security-scanning` | yes. For more than a small mending, [open a wish](https://github.com/pavedroads/company-handbook/issues/new?template=wish.yml) first, so that nobody works for nothing |
+| `company-org` | no. It says who the people of the firm are |
 | `platform-deployments` | no. Only our program writes there |
 | the apps and the wikis of the teams | no. They belong to the story of the invented teams |
 
@@ -27,7 +27,7 @@ You hear from a person within two weeks.
 
 - Does it do one thing, and does the text say which?
 - Is there a test that fails without it?
-- Is it plain English? Many of our readers learned it later. [Our words](https://pavedroads.github.io/handbook/look-up/words/)
+- Is it plain English? Many of our readers learned it later. [Our words](https://pavedroads.github.io/company-handbook/look-up/words/)
 - Does it hold anything private? A check refuses e-mail addresses, private networks and keys. What you push is public from the first second, also when the check then says no.
 
 ## Before your first commit

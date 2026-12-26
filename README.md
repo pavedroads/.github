@@ -34,6 +34,6 @@ There are no versions. What is on `main` is what a visitor sees.
 
 ## Where the rest is written
 
-Everything longer stands in the [handbook](https://github.com/pavedroads/handbook).
+Everything longer stands in the [handbook](https://github.com/pavedroads/company-handbook).
 
 This repository belongs to Platform. It is one of several that make up [Paved Roads](https://github.com/pavedroads), a small and complete example of a developer platform. Licence: [MIT](LICENSE).
