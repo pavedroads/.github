@@ -13,7 +13,7 @@ A repository called `.github` is special on GitHub. Its pages and forms show up 
 
 **Only what GitHub has.** `profile/README.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md`, three forms, and one form for flaws. A visitor arrives on GitHub first, and these pages need nothing that runs. For everything longer they lead to `pavedroads.dev`. Looked at: that site as the first page. It would be one click further away.
 
-**No repository has a form of its own.** As soon as one repository has one, GitHub shows none of ours there. So the wish for a path or an image is one of the three, and neither `platform-golden-paths` nor `platform-images` needs another. Looked at: a set for each repository. That is 23 sets that drift apart.
+**No repository has a form of its own.** As soon as one repository has one, GitHub shows none of ours there. So the wish for a path or an image is one of the three, and neither `platform-archetypes`, where the paths lie, nor `platform-images` needs another. Looked at: a set for each repository. That is 23 sets that drift apart.
 
 **The forms set no label.** GitHub leaves a label out, without a word, when the repository does not have it. The first line of a form says which kind it is.
 
