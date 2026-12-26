@@ -8,7 +8,7 @@ A team describes its app in one short file and asks with one command, `pave`. Th
 
 **Begin here: [the handbook](https://pavedroads.github.io/company-handbook/).** It has a page for somebody who is new, for somebody who has something to finish, and for somebody who wants to know why.
 
-![An invented payments firm with its five apps stands on a real developer platform. A product team writes code and one file, and asks with one command. An approver says yes. The platform builds, checks, signs and runs the app, and a last check lets no app start unsigned.](../docs/drawings/firm-and-platform.png)
+![](../docs/drawings/firm-and-platform.png)
 
 *Its source is [firm-and-platform.drawio](../docs/drawings/firm-and-platform.drawio), and [this is how to change it](https://pavedroads.github.io/company-handbook/do/change-a-drawing/).*
 

@@ -38,7 +38,7 @@
       <mxGeometry x="14" y="44" width="208.8" height="74" as="geometry" />
      </mxCell>
     </UserObject>
-    <UserObject label="&lt;b style=&quot;font-size:19px;color:#172235;font-family:Courier New&quot;&gt;payments&lt;/b&gt;&lt;br&gt;takes money" link="https://github.com/pavedroads/product-api-payments" id="payments">
+    <UserObject label="&lt;b style=&quot;font-size:19px;color:#172235;font-family:Courier New&quot;&gt;payments&lt;/b&gt;&lt;br&gt;takes cash" link="https://github.com/pavedroads/product-api-payments" id="payments">
      <mxCell style="shape=label;rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#FFFFFF;strokeColor=#CBD5DE;strokeWidth=2;align=left;verticalAlign=middle;spacing=10;spacingLeft=44;spacingRight=0;fontFamily=Helvetica;fontSize=17;fontColor=#4A5868;fontStyle=0;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM1MjYwNzAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB3aWR0aD0iMjAiIGhlaWdodD0iMTQiIHg9IjIiIHk9IjUiIHJ4PSIyIiAvPiA8bGluZSB4MT0iMiIgeDI9IjIyIiB5MT0iMTAiIHkyPSIxMCIgLz4gPHBhdGggZD0iTTYgMTRoMiIgLz48L3N2Zz4=;imageWidth=26;imageHeight=26;imageAlign=left;imageVerticalAlign=middle;" vertex="1" parent="firm">
       <mxGeometry x="234.8" y="44" width="208.8" height="74" as="geometry" />
      </mxCell>
