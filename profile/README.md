@@ -63,7 +63,7 @@ $ git clone https://github.com/pavedroads/product-web-merchant-app && cd product
 $ pave app run
 ```
 
-That needs Git, Docker and Node 26, and no sign-in. The other commands need a platform, and none of ours answers on the internet.
+That needs Git, Docker and Node 26, and no sign-in. We tried it on Linux. On a Mac and on Windows only an app without a database was tried. Most other commands need a platform, and none of ours answers on the internet.
 
 **The five apps, with a shop that you can click through.** You need Node 26, Docker with Compose, and about 600 MB of free memory. Nobody has tried it on anything but Linux:
 
