@@ -28,5 +28,5 @@ None. This is the first change.
 
 - Owner: Platform. Security answers the private reports.
 - GitHub shows these pages in every repository that has none of its own. So no other repository writes its own version, also not `platform-archetypes`, where the golden paths lie.
-- Leans on `platform-clusters/demo-machine` for the demo, on `org/github-settings` for private reports and for the yes before a stranger's run, on `security-guardrails/approval` for the two who read, and on `platform-workflows/app-build` and `platform-cli/apps` for the check for private things in every repository.
+- Leans on `platform-clusters/demo-machine` for the demo, on `company-org/github-settings` for private reports and for the yes before a stranger's run, on `security-guardrails/approval` for the two who read, and on `platform-workflows/app-build` and `platform-cli/apps` for the check for private things in every repository.
 - By hand, by an owner: pin six repositories, and give Security the right to see private reports.

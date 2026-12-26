@@ -1,4 +1,4 @@
-// What we say about our other repositories, compared with the list of them in org, as it stands on main.
+// What we say about our other repositories, compared with the list of them in company-org, as it stands on main.
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
@@ -19,13 +19,13 @@ async function where(path: string, status: number, repositories = all.filter(({ 
 }
 
 before(async () => {
-  const list = await fetch('https://raw.githubusercontent.com/pavedroads/org/main/repositories.yaml', { signal: AbortSignal.timeout(15_000) })
+  const list = await fetch('https://raw.githubusercontent.com/pavedroads/company-org/main/repositories.yaml', { signal: AbortSignal.timeout(15_000) })
   assert.ok(list.ok, 'GitHub did not send the list of our repositories. Nothing is wrong with your change. Try again in a minute.')
   all = Object.entries(parse(await list.text()) as Record<string, Line>).map(([name, line]) => {
     const { team, visibility, retired } = typeof line === 'string' ? { team: line } as Exclude<Line, string> : line
     return { name, team, open: visibility !== 'private' && !retired }
   })
-  // Its line in `org` comes first, and the repository a little later.
+  // Its line in `company-org` comes first, and the repository a little later.
   const notYet = await where('tree/main', 404)
   all = all.filter(({ name }) => !notYet.includes(name))
   assert.ok(all.length > 15)

@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        **This is a question.** A person answers within two weeks. The [handbook](https://pavedroads.github.io/handbook/) may be faster: it has one search over everything.
+        **This is a question.** A person answers within two weeks. The [handbook](https://pavedroads.github.io/company-handbook/) may be faster: it has one search over everything.
   - type: textarea
     id: question
     attributes:

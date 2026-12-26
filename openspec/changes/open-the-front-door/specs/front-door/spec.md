@@ -56,7 +56,7 @@ A check in every repository SHALL refuse a change with an address from a private
 
 ### Requirement: The licence stands in every repository
 
-Every public repository SHALL have the MIT licence as its own file. The hourly check in `org` names each one without it.
+Every public repository SHALL have the MIT licence as its own file. The hourly check in `company-org` names each one without it.
 
 #### Scenario: One was forgotten
 - **WHEN** a new repository has no `LICENSE`
