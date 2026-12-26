@@ -56,7 +56,7 @@ You sign in as Leila, who does not exist. The small program signs you in by itse
 
 `npm ci` says a few times that it skips an integrity check. It means our own packages. npm takes them from GitHub by the number of a commit, and such a number belongs to exactly one content.
 
-**The five apps, with a shop that you can click through.** You need Node 26, Docker with Compose, and 700 MB of free memory. Nobody has tried it on anything but Linux:
+**The five apps, with a shop that you can click through.** You need Node 26, Docker with Compose, and about 600 MB of free memory. Nobody has tried it on anything but Linux:
 
 ```console
 $ git clone https://github.com/pavedroads/platform-golden-paths && cd platform-golden-paths/practice/together
