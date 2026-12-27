@@ -90,7 +90,7 @@
       <mxGeometry x="278" y="186" width="244" height="84" as="geometry" />
      </mxCell>
     </UserObject>
-    <UserObject label="&lt;b style=&quot;font-size:21px;color:#4B3785&quot;&gt;Porthos&lt;/b&gt;&lt;br&gt;looks for flaws&lt;br&gt;&lt;font face=&quot;Courier New&quot; style=&quot;font-size:15.64px&quot;&gt;security-scanning&lt;/font&gt;" link="https://github.com/pavedroads/security-scanning" id="porthos">
+    <UserObject label="&lt;b style=&quot;font-size:21px;color:#4B3785&quot;&gt;Our scanner&lt;/b&gt;&lt;br&gt;looks for flaws&lt;br&gt;&lt;font face=&quot;Courier New&quot; style=&quot;font-size:15.64px&quot;&gt;security-scanning&lt;/font&gt;" link="https://github.com/pavedroads/security-scanning" id="scanner">
      <mxCell style="shape=label;rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#F2EEFB;strokeColor=#B0A0DC;strokeWidth=2;align=left;verticalAlign=middle;spacing=10;spacingLeft=44;spacingRight=0;fontFamily=Helvetica;fontSize=17;fontColor=#594C80;fontStyle=0;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM2QjUyQjAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyA3VjVhMiAyIDAgMCAxIDItMmgyIiAvPiA8cGF0aCBkPSJNMTcgM2gyYTIgMiAwIDAgMSAyIDJ2MiIgLz4gPHBhdGggZD0iTTIxIDE3djJhMiAyIDAgMCAxLTIgMmgtMiIgLz4gPHBhdGggZD0iTTcgMjFINWEyIDIgMCAwIDEtMi0ydi0yIiAvPiA8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIzIiAvPiA8cGF0aCBkPSJtMTYgMTYtMS45LTEuOSIgLz48L3N2Zz4=;imageWidth=26;imageHeight=26;imageAlign=left;imageVerticalAlign=middle;" vertex="1" parent="platform">
       <mxGeometry x="598" y="186" width="244" height="84" as="geometry" />
      </mxCell>
@@ -118,7 +118,7 @@
       <mxPoint x="98.4717" y="0" as="offset" />
      </mxGeometry>
     </mxCell>
-    <mxCell id="pave-to-porthos" value="asks" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=14;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=12;strokeColor=#5B6B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#4A5868;labelBackgroundColor=#F7F9FB;" edge="1" parent="1" source="pave" target="porthos">
+    <mxCell id="pave-to-scanner" value="asks" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=14;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=12;strokeColor=#5B6B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#4A5868;labelBackgroundColor=#F7F9FB;" edge="1" parent="1" source="pave" target="scanner">
      <mxGeometry relative="1" as="geometry" x="0" y="0">
       <mxPoint x="0" y="0" as="offset" />
      </mxGeometry>
