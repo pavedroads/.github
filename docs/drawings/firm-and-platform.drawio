@@ -95,7 +95,7 @@
       <mxGeometry x="598" y="186" width="244" height="84" as="geometry" />
      </mxCell>
     </UserObject>
-    <UserObject label="&lt;b style=&quot;font-size:19px;color:#4B3785&quot;&gt;Approval service&lt;/b&gt;&lt;br&gt;a person says yes here&lt;br&gt;&lt;font face=&quot;Courier New&quot; style=&quot;font-size:15.64px&quot;&gt;security-guardrails&lt;/font&gt;" link="https://github.com/pavedroads/security-guardrails" id="yes">
+    <UserObject label="&lt;b style=&quot;font-size:19px;color:#4B3785&quot;&gt;Approval service&lt;/b&gt;&lt;br&gt;a person says yes here&lt;br&gt;&lt;font face=&quot;Courier New&quot; style=&quot;font-size:15.64px&quot;&gt;security-guardrails&lt;/font&gt;" link="https://github.com/pavedroads/security-guardrails" id="approval">
      <mxCell style="shape=label;rounded=1;absoluteArcSize=1;arcSize=14;html=1;whiteSpace=wrap;fillColor=#F2EEFB;strokeColor=#B0A0DC;strokeWidth=2;align=left;verticalAlign=middle;spacing=10;spacingLeft=44;spacingRight=0;fontFamily=Helvetica;fontSize=17;fontColor=#594C80;fontStyle=0;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM2QjUyQjAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjAgMTNjMCA1LTMuNSA3LjUtNy42NiA4Ljk1YTEgMSAwIDAgMS0uNjctLjAxQzcuNSAyMC41IDQgMTggNCAxM1Y2YTEgMSAwIDAgMSAxLTFjMiAwIDQuNS0xLjIgNi4yNC0yLjcyYTEuMTcgMS4xNyAwIDAgMSAxLjUyIDBDMTQuNTEgMy44MSAxNyA1IDE5IDVhMSAxIDAgMCAxIDEgMXoiIC8+PC9zdmc+;imageWidth=26;imageHeight=26;imageAlign=left;imageVerticalAlign=middle;" vertex="1" parent="platform">
       <mxGeometry x="862" y="186" width="244" height="84" as="geometry" />
      </mxCell>
@@ -113,7 +113,7 @@
       <mxPoint x="71.3828" y="0" as="offset" />
      </mxGeometry>
     </mxCell>
-    <mxCell id="team-to-yes" value="an approver says yes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=14;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=12;strokeColor=#5B6B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;exitX=0.8125;exitY=0;exitDx=0;exitDy=0;entryX=0.196721;entryY=1;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#4A5868;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="team" target="yes">
+    <mxCell id="team-to-approval" value="an approver says yes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=14;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=12;strokeColor=#5B6B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;exitX=0.8125;exitY=0;exitDx=0;exitDy=0;entryX=0.196721;entryY=1;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#4A5868;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="team" target="approval">
      <mxGeometry relative="1" as="geometry" x="-0.2" y="0">
       <mxPoint x="98.4717" y="0" as="offset" />
      </mxGeometry>
@@ -133,7 +133,7 @@
       <mxPoint x="79.0713" y="0" as="offset" />
      </mxGeometry>
     </mxCell>
-    <mxCell id="yes-to-last-check" value="signed permit" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=14;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=12;strokeColor=#5B6B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;dashed=1;dashPattern=3 2;exitX=0.196721;exitY=0;exitDx=0;exitDy=0;entryX=0.820513;entryY=1;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#4A5868;labelBackgroundColor=#F7F9FB;" edge="1" parent="1" source="yes" target="last-check">
+    <mxCell id="approval-to-last-check" value="signed permit" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=14;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=12;strokeColor=#5B6B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;dashed=1;dashPattern=3 2;exitX=0.196721;exitY=0;exitDx=0;exitDy=0;entryX=0.820513;entryY=1;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#4A5868;labelBackgroundColor=#F7F9FB;" edge="1" parent="1" source="approval" target="last-check">
      <mxGeometry relative="1" as="geometry" x="0" y="0">
       <mxPoint x="67.7324" y="0" as="offset" />
      </mxGeometry>

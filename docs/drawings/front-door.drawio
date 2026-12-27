@@ -112,12 +112,12 @@
      </mxGeometry>
     </mxCell>
     <mxCell id="visitor-to-others" value="opens" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=14;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=12;strokeColor=#5B6B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;exitX=0;exitY=0.8;exitDx=0;exitDy=0;entryX=1;entryY=0.0628931;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#4A5868;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="visitor" target="others">
-     <mxGeometry relative="1" as="geometry" x="0.5" y="0">
+     <mxGeometry relative="1" as="geometry" x="0" y="0">
       <Array as="points">
        <mxPoint x="864" y="195.2" />
        <mxPoint x="864" y="256" />
       </Array>
-      <mxPoint x="0" y="0" as="offset" />
+      <mxPoint x="34" y="0" as="offset" />
      </mxGeometry>
     </mxCell>
     <mxCell id="others-to-issue" value="a form" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=14;orthogonalLoop=1;jettySize=auto;html=1;jumpStyle=arc;jumpSize=12;strokeColor=#5B6B80;strokeWidth=2.5;endArrow=block;endFill=1;endSize=6;startArrow=none;startFill=1;startSize=6;exitX=1;exitY=0.220126;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;fontSize=17;fontStyle=1;fontColor=#4A5868;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="others" target="issue">
