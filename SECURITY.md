@@ -18,7 +18,7 @@ There is no reward in money. The firm is invented, and the platform is a gift.
 
 ## What counts
 
-Everything in this organisation: the code, the workflows, the images, the page for a yes, and the example files, because others copy them.
+Everything in this organisation: the code, the workflows, the images, the approval page, and the example files, because others copy them.
 
 Good to know before you begin:
 
