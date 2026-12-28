@@ -46,4 +46,4 @@ A repository called `.github` is special on GitHub. Its pages and forms show up 
 - The whole demo on an empty machine, by somebody who did not build it, without any sign-in of ours. Both virtual machines, their walls and the three clusters have run.
 - A private report: who is told, and whether Security sees it on the Free plan.
 - That a run from outside waits for a yes every time, on the Free plan.
-- That every page and form shows up in a repository that has none.
+- That the forms for a question and for a wish, and the page where to ask, show up in a repository that has none. The other pages were seen in `company-specs`, and the form "Something is wrong" in `company-handbook`.
